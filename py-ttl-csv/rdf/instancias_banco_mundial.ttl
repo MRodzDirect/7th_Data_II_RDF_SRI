@@ -1,0 +1,952 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix sri:  <http://example.org/ec/sri-territorial/> .
+
+# INSTANCIAS: Banco Mundial (renta petrolera e inflación de Ecuador)
+# Generado por scripts/transformar_a_rdf.py con las clases y propiedades de rdf/esquema_rdf.ttl.
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1970 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1970"^^xsd:gYear ;
+    sri:valorIndicador 0.0208366992407299 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1971 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1971"^^xsd:gYear ;
+    sri:valorIndicador 0.0319320365559042 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1972 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1972"^^xsd:gYear ;
+    sri:valorIndicador 0.722424845709208 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1973 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1973"^^xsd:gYear ;
+    sri:valorIndicador 2.80924506220655 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1974 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1974"^^xsd:gYear ;
+    sri:valorIndicador 7.83255695502559 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1975 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1975"^^xsd:gYear ;
+    sri:valorIndicador 5.85937661903557 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1976 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1976"^^xsd:gYear ;
+    sri:valorIndicador 6.26975907495402 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1977 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1977"^^xsd:gYear ;
+    sri:valorIndicador 4.32661744460753 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1978 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1978"^^xsd:gYear ;
+    sri:valorIndicador 4.87918049300881 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1979 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1979"^^xsd:gYear ;
+    sri:valorIndicador 11.1098691939219 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1980 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1980"^^xsd:gYear ;
+    sri:valorIndicador 10.5805004761534 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1981 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1981"^^xsd:gYear ;
+    sri:valorIndicador 7.43648308936248 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1982 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1982"^^xsd:gYear ;
+    sri:valorIndicador 4.75132859913941 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1983 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1983"^^xsd:gYear ;
+    sri:valorIndicador 8.67513964178264 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1984 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1984"^^xsd:gYear ;
+    sri:valorIndicador 9.35151976845996 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1985 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1985"^^xsd:gYear ;
+    sri:valorIndicador 9.45521760977848 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1986 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1986"^^xsd:gYear ;
+    sri:valorIndicador 4.68377906637246 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1987 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1987"^^xsd:gYear ;
+    sri:valorIndicador 4.99756494027957 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1988 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1988"^^xsd:gYear ;
+    sri:valorIndicador 6.87057152668533 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1989 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1989"^^xsd:gYear ;
+    sri:valorIndicador 9.05299642422294 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1990 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1990"^^xsd:gYear ;
+    sri:valorIndicador 11.991103925352 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1991 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1991"^^xsd:gYear ;
+    sri:valorIndicador 6.18084017507188 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1992 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1992"^^xsd:gYear ;
+    sri:valorIndicador 6.68067546189167 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1993 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1993"^^xsd:gYear ;
+    sri:valorIndicador 6.52474732068662 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1994 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1994"^^xsd:gYear ;
+    sri:valorIndicador 5.8266784850764 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1995 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1995"^^xsd:gYear ;
+    sri:valorIndicador 6.45365140471758 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1996 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1996"^^xsd:gYear ;
+    sri:valorIndicador 7.78787008443719 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1997 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1997"^^xsd:gYear ;
+    sri:valorIndicador 6.17219683622489 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1998 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1998"^^xsd:gYear ;
+    sri:valorIndicador 3.21214311967333 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_1999 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "1999"^^xsd:gYear ;
+    sri:valorIndicador 7.86330811758721 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2000 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2000"^^xsd:gYear ;
+    sri:valorIndicador 16.3324950885101 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2001 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2001"^^xsd:gYear ;
+    sri:valorIndicador 9.09069290930629 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2002 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2002"^^xsd:gYear ;
+    sri:valorIndicador 8.07370405839442 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2003 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2003"^^xsd:gYear ;
+    sri:valorIndicador 8.39147653417875 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2004 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2004"^^xsd:gYear ;
+    sri:valorIndicador 12.2508252521177 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2005 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2005"^^xsd:gYear ;
+    sri:valorIndicador 16.5366396462506 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2006 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2006"^^xsd:gYear ;
+    sri:valorIndicador 17.9868791091883 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2007 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2007"^^xsd:gYear ;
+    sri:valorIndicador 16.5138217754915 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2008 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2008"^^xsd:gYear ;
+    sri:valorIndicador 18.654574856841 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2009 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2009"^^xsd:gYear ;
+    sri:valorIndicador 8.82457083402611 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2010 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2010"^^xsd:gYear ;
+    sri:valorIndicador 11.1941478463167 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2011 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2011"^^xsd:gYear ;
+    sri:valorIndicador 16.0118572281981 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2012 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2012"^^xsd:gYear ;
+    sri:valorIndicador 13.9638597674194 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2013 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2013"^^xsd:gYear ;
+    sri:valorIndicador 12.2978605117168 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2014 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2014"^^xsd:gYear ;
+    sri:valorIndicador 11.0826381316277 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2015 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2015"^^xsd:gYear ;
+    sri:valorIndicador 4.19483660505841 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2016 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2016"^^xsd:gYear ;
+    sri:valorIndicador 3.26158550456448 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2017 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2017"^^xsd:gYear ;
+    sri:valorIndicador 4.51289936555742 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2018 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2018"^^xsd:gYear ;
+    sri:valorIndicador 6.75910009874679 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2019 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2019"^^xsd:gYear ;
+    sri:valorIndicador 5.52629823993135 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2020 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2020"^^xsd:gYear ;
+    sri:valorIndicador 2.56275988674609 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_NY_GDP_PETR_RT_ZS_2021 a sri:RentaPetrolera ;
+    sri:codigoIndicador "NY.GDP.PETR.RT.ZS" ;
+    sri:nombreIndicador "Oil rents (% of GDP)" ;
+    sri:anioIndicador "2021"^^xsd:gYear ;
+    sri:valorIndicador 6.40325083301788 ;
+    sri:unidadIndicador "% del PIB" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1960 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1960"^^xsd:gYear ;
+    sri:valorIndicador 1.67659912611284 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1961 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1961"^^xsd:gYear ;
+    sri:valorIndicador 3.98562050634913 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1962 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1962"^^xsd:gYear ;
+    sri:valorIndicador 2.87088531460978 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1963 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1963"^^xsd:gYear ;
+    sri:valorIndicador 5.93950905922402 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1964 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1964"^^xsd:gYear ;
+    sri:valorIndicador 4.03420453764318 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1965 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1965"^^xsd:gYear ;
+    sri:valorIndicador 3.06907066175735 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1966 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1966"^^xsd:gYear ;
+    sri:valorIndicador 5.45372692773331 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1967 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1967"^^xsd:gYear ;
+    sri:valorIndicador 3.81813815731008 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1968 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1968"^^xsd:gYear ;
+    sri:valorIndicador 4.31765612971042 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1969 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1969"^^xsd:gYear ;
+    sri:valorIndicador 6.32668144851302 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1970 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1970"^^xsd:gYear ;
+    sri:valorIndicador 5.17127612015702 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1971 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1971"^^xsd:gYear ;
+    sri:valorIndicador 9.52167078004852 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1972 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1972"^^xsd:gYear ;
+    sri:valorIndicador 7.52511790034721 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1973 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1973"^^xsd:gYear ;
+    sri:valorIndicador 12.1281464590341 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1974 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1974"^^xsd:gYear ;
+    sri:valorIndicador 22.7040816226158 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1975 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1975"^^xsd:gYear ;
+    sri:valorIndicador 14.2896742946894 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1976 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1976"^^xsd:gYear ;
+    sri:valorIndicador 10.1746301165654 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1977 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1977"^^xsd:gYear ;
+    sri:valorIndicador 12.9444138723699 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1978 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1978"^^xsd:gYear ;
+    sri:valorIndicador 13.0981385838539 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1979 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1979"^^xsd:gYear ;
+    sri:valorIndicador 10.1171908690016 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1980 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1980"^^xsd:gYear ;
+    sri:valorIndicador 11.9092893836133 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1981 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1981"^^xsd:gYear ;
+    sri:valorIndicador 14.0479686718868 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1982 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1982"^^xsd:gYear ;
+    sri:valorIndicador 16.2844880461285 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1983 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1983"^^xsd:gYear ;
+    sri:valorIndicador 48.4182220804491 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1984 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1984"^^xsd:gYear ;
+    sri:valorIndicador 31.2195815120372 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1985 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1985"^^xsd:gYear ;
+    sri:valorIndicador 27.9936107429225 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1986 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1986"^^xsd:gYear ;
+    sri:valorIndicador 23.0302261142617 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1987 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1987"^^xsd:gYear ;
+    sri:valorIndicador 29.5039972488395 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1988 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1988"^^xsd:gYear ;
+    sri:valorIndicador 58.2162865413937 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1989 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1989"^^xsd:gYear ;
+    sri:valorIndicador 75.6481901026386 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1990 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1990"^^xsd:gYear ;
+    sri:valorIndicador 48.5191129963727 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1991 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1991"^^xsd:gYear ;
+    sri:valorIndicador 48.7180806752191 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1992 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1992"^^xsd:gYear ;
+    sri:valorIndicador 54.6078215093595 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1993 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1993"^^xsd:gYear ;
+    sri:valorIndicador 44.9550537592164 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1994 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1994"^^xsd:gYear ;
+    sri:valorIndicador 27.3108817940494 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1995 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1995"^^xsd:gYear ;
+    sri:valorIndicador 22.9341344145803 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1996 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1996"^^xsd:gYear ;
+    sri:valorIndicador 24.4114592150673 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1997 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1997"^^xsd:gYear ;
+    sri:valorIndicador 30.6575675722173 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1998 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1998"^^xsd:gYear ;
+    sri:valorIndicador 36.0984331623886 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_1999 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "1999"^^xsd:gYear ;
+    sri:valorIndicador 52.2420051858223 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2000 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2000"^^xsd:gYear ;
+    sri:valorIndicador 96.0963756926096 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2001 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2001"^^xsd:gYear ;
+    sri:valorIndicador 37.6767454518095 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2002 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2002"^^xsd:gYear ;
+    sri:valorIndicador 12.4835980082093 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2003 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2003"^^xsd:gYear ;
+    sri:valorIndicador 7.9293648746156 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2004 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2004"^^xsd:gYear ;
+    sri:valorIndicador 2.74323198926708 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2005 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2005"^^xsd:gYear ;
+    sri:valorIndicador 2.16827701183718 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2006 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2006"^^xsd:gYear ;
+    sri:valorIndicador 3.29874846258221 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2007 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2007"^^xsd:gYear ;
+    sri:valorIndicador 2.27618478002114 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2008 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2008"^^xsd:gYear ;
+    sri:valorIndicador 8.40009593987463 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2009 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2009"^^xsd:gYear ;
+    sri:valorIndicador 5.15996829181045 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2010 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2010"^^xsd:gYear ;
+    sri:valorIndicador 3.55437734567845 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2011 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2011"^^xsd:gYear ;
+    sri:valorIndicador 4.4745326579584 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2012 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2012"^^xsd:gYear ;
+    sri:valorIndicador 5.10172180958665 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2013 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2013"^^xsd:gYear ;
+    sri:valorIndicador 2.72177577710361 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2014 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2014"^^xsd:gYear ;
+    sri:valorIndicador 3.58922016616672 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2015 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2015"^^xsd:gYear ;
+    sri:valorIndicador 3.96664623255349 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2016 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2016"^^xsd:gYear ;
+    sri:valorIndicador 1.72826463324541 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2017 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2017"^^xsd:gYear ;
+    sri:valorIndicador 0.417335588666824 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2018 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2018"^^xsd:gYear ;
+    sri:valorIndicador -0.224103246005471 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2019 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2019"^^xsd:gYear ;
+    sri:valorIndicador 0.266012515466154 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2020 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2020"^^xsd:gYear ;
+    sri:valorIndicador -0.3388723925623 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2021 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2021"^^xsd:gYear ;
+    sri:valorIndicador 0.13325138609647 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2022 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2022"^^xsd:gYear ;
+    sri:valorIndicador 3.46616972213076 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2023 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2023"^^xsd:gYear ;
+    sri:valorIndicador 2.21568764237058 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2024 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2024"^^xsd:gYear ;
+    sri:valorIndicador 1.54732515615369 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+
+sri:Indicador_FP_CPI_TOTL_ZG_2025 a sri:Inflacion ;
+    sri:codigoIndicador "FP.CPI.TOTL.ZG" ;
+    sri:nombreIndicador "Inflation, consumer prices (annual %)" ;
+    sri:anioIndicador "2025"^^xsd:gYear ;
+    sri:valorIndicador 0.710469324989001 ;
+    sri:unidadIndicador "% anual" ;
+    sri:esProyeccion false .
+

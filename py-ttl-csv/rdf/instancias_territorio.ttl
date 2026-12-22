@@ -1,0 +1,1535 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix sri:  <http://example.org/ec/sri-territorial/> .
+
+# INSTANCIAS: provincias, cantones y sectores CIIU (unión de SRI 2021 y 2025)
+# Generado por scripts/transformar_a_rdf.py con las clases y propiedades de rdf/esquema_rdf.ttl.
+
+sri:Provincia_AZUAY a sri:Provincia ;
+    sri:idProvincia "AZUAY" ;
+    sri:nombreProvincia "AZUAY" ;
+    sri:tieneCanton sri:Canton_AZUAY_CAMILO_PONCE_ENRIQUEZ ;
+    sri:tieneCanton sri:Canton_AZUAY_CHORDELEG ;
+    sri:tieneCanton sri:Canton_AZUAY_CUENCA ;
+    sri:tieneCanton sri:Canton_AZUAY_EL_PAN ;
+    sri:tieneCanton sri:Canton_AZUAY_GIRON ;
+    sri:tieneCanton sri:Canton_AZUAY_GUACHAPALA ;
+    sri:tieneCanton sri:Canton_AZUAY_GUALACEO ;
+    sri:tieneCanton sri:Canton_AZUAY_NABON ;
+    sri:tieneCanton sri:Canton_AZUAY_ONA ;
+    sri:tieneCanton sri:Canton_AZUAY_PAUTE ;
+    sri:tieneCanton sri:Canton_AZUAY_PUCARA ;
+    sri:tieneCanton sri:Canton_AZUAY_SANTA_ISABEL ;
+    sri:tieneCanton sri:Canton_AZUAY_SAN_FERNANDO ;
+    sri:tieneCanton sri:Canton_AZUAY_SEVILLA_DE_ORO ;
+    sri:tieneCanton sri:Canton_AZUAY_SIGSIG .
+
+sri:Provincia_BOLIVAR a sri:Provincia ;
+    sri:idProvincia "BOLIVAR" ;
+    sri:nombreProvincia "BOLIVAR" ;
+    sri:tieneCanton sri:Canton_BOLIVAR_CALUMA ;
+    sri:tieneCanton sri:Canton_BOLIVAR_CHILLANES ;
+    sri:tieneCanton sri:Canton_BOLIVAR_CHIMBO ;
+    sri:tieneCanton sri:Canton_BOLIVAR_ECHEANDIA ;
+    sri:tieneCanton sri:Canton_BOLIVAR_GUARANDA ;
+    sri:tieneCanton sri:Canton_BOLIVAR_LAS_NAVES ;
+    sri:tieneCanton sri:Canton_BOLIVAR_SAN_MIGUEL .
+
+sri:Provincia_CANAR a sri:Provincia ;
+    sri:idProvincia "CANAR" ;
+    sri:nombreProvincia "CAÑAR" ;
+    sri:tieneCanton sri:Canton_CANAR_AZOGUES ;
+    sri:tieneCanton sri:Canton_CANAR_BIBLIAN ;
+    sri:tieneCanton sri:Canton_CANAR_CANAR ;
+    sri:tieneCanton sri:Canton_CANAR_DELEG ;
+    sri:tieneCanton sri:Canton_CANAR_EL_TAMBO ;
+    sri:tieneCanton sri:Canton_CANAR_LA_TRONCAL ;
+    sri:tieneCanton sri:Canton_CANAR_SUSCAL .
+
+sri:Provincia_CARCHI a sri:Provincia ;
+    sri:idProvincia "CARCHI" ;
+    sri:nombreProvincia "CARCHI" ;
+    sri:tieneCanton sri:Canton_CARCHI_BOLIVAR ;
+    sri:tieneCanton sri:Canton_CARCHI_ESPEJO ;
+    sri:tieneCanton sri:Canton_CARCHI_MIRA ;
+    sri:tieneCanton sri:Canton_CARCHI_MONTUFAR ;
+    sri:tieneCanton sri:Canton_CARCHI_SAN_PEDRO_DE_HUACA ;
+    sri:tieneCanton sri:Canton_CARCHI_TULCAN .
+
+sri:Provincia_CHIMBORAZO a sri:Provincia ;
+    sri:idProvincia "CHIMBORAZO" ;
+    sri:nombreProvincia "CHIMBORAZO" ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_ALAUSI ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_CHAMBO ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_CHUNCHI ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_COLTA ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_CUMANDA ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_GUAMOTE ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_GUANO ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_PALLATANGA ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_PENIPE ;
+    sri:tieneCanton sri:Canton_CHIMBORAZO_RIOBAMBA .
+
+sri:Provincia_COTOPAXI a sri:Provincia ;
+    sri:idProvincia "COTOPAXI" ;
+    sri:nombreProvincia "COTOPAXI" ;
+    sri:tieneCanton sri:Canton_COTOPAXI_LATACUNGA ;
+    sri:tieneCanton sri:Canton_COTOPAXI_LA_MANA ;
+    sri:tieneCanton sri:Canton_COTOPAXI_PANGUA ;
+    sri:tieneCanton sri:Canton_COTOPAXI_PUJILI ;
+    sri:tieneCanton sri:Canton_COTOPAXI_SALCEDO ;
+    sri:tieneCanton sri:Canton_COTOPAXI_SAQUISILI ;
+    sri:tieneCanton sri:Canton_COTOPAXI_SIGCHOS .
+
+sri:Provincia_EL_ORO a sri:Provincia ;
+    sri:idProvincia "EL_ORO" ;
+    sri:nombreProvincia "EL ORO" ;
+    sri:tieneCanton sri:Canton_EL_ORO_ARENILLAS ;
+    sri:tieneCanton sri:Canton_EL_ORO_ATAHUALPA ;
+    sri:tieneCanton sri:Canton_EL_ORO_BALSAS ;
+    sri:tieneCanton sri:Canton_EL_ORO_CHILLA ;
+    sri:tieneCanton sri:Canton_EL_ORO_EL_GUABO ;
+    sri:tieneCanton sri:Canton_EL_ORO_HUAQUILLAS ;
+    sri:tieneCanton sri:Canton_EL_ORO_LAS_LAJAS ;
+    sri:tieneCanton sri:Canton_EL_ORO_MACHALA ;
+    sri:tieneCanton sri:Canton_EL_ORO_MARCABELI ;
+    sri:tieneCanton sri:Canton_EL_ORO_PASAJE ;
+    sri:tieneCanton sri:Canton_EL_ORO_PINAS ;
+    sri:tieneCanton sri:Canton_EL_ORO_PORTOVELO ;
+    sri:tieneCanton sri:Canton_EL_ORO_SANTA_ROSA ;
+    sri:tieneCanton sri:Canton_EL_ORO_ZARUMA .
+
+sri:Provincia_ESMERALDAS a sri:Provincia ;
+    sri:idProvincia "ESMERALDAS" ;
+    sri:nombreProvincia "ESMERALDAS" ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_ATACAMES ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_ELOY_ALFARO ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_ESMERALDAS ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_LA_CONCORDIA ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_MUISNE ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_QUININDE ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_RIO_VERDE ;
+    sri:tieneCanton sri:Canton_ESMERALDAS_SAN_LORENZO .
+
+sri:Provincia_GALAPAGOS a sri:Provincia ;
+    sri:idProvincia "GALAPAGOS" ;
+    sri:nombreProvincia "GALAPAGOS" ;
+    sri:tieneCanton sri:Canton_GALAPAGOS_ISABELA ;
+    sri:tieneCanton sri:Canton_GALAPAGOS_SANTA_CRUZ ;
+    sri:tieneCanton sri:Canton_GALAPAGOS_SAN_CRISTOBAL .
+
+sri:Provincia_GUAYAS a sri:Provincia ;
+    sri:idProvincia "GUAYAS" ;
+    sri:nombreProvincia "GUAYAS" ;
+    sri:tieneCanton sri:Canton_GUAYAS_ALFREDO_BAQUERIZO_MORENO ;
+    sri:tieneCanton sri:Canton_GUAYAS_BALAO ;
+    sri:tieneCanton sri:Canton_GUAYAS_BALZAR ;
+    sri:tieneCanton sri:Canton_GUAYAS_COLIMES ;
+    sri:tieneCanton sri:Canton_GUAYAS_CORONEL_MARCELINO_MARIDUENA ;
+    sri:tieneCanton sri:Canton_GUAYAS_DAULE ;
+    sri:tieneCanton sri:Canton_GUAYAS_DURAN ;
+    sri:tieneCanton sri:Canton_GUAYAS_EL_EMPALME ;
+    sri:tieneCanton sri:Canton_GUAYAS_EL_TRIUNFO ;
+    sri:tieneCanton sri:Canton_GUAYAS_GENERAL_ANTONIO_ELIZALDE ;
+    sri:tieneCanton sri:Canton_GUAYAS_GUAYAQUIL ;
+    sri:tieneCanton sri:Canton_GUAYAS_ISIDRO_AYORA ;
+    sri:tieneCanton sri:Canton_GUAYAS_LOMAS_DE_SARGENTILLO ;
+    sri:tieneCanton sri:Canton_GUAYAS_MILAGRO ;
+    sri:tieneCanton sri:Canton_GUAYAS_NARANJAL ;
+    sri:tieneCanton sri:Canton_GUAYAS_NARANJITO ;
+    sri:tieneCanton sri:Canton_GUAYAS_NOBOL ;
+    sri:tieneCanton sri:Canton_GUAYAS_PALESTINA ;
+    sri:tieneCanton sri:Canton_GUAYAS_PEDRO_CARBO ;
+    sri:tieneCanton sri:Canton_GUAYAS_PLAYAS ;
+    sri:tieneCanton sri:Canton_GUAYAS_SALINAS ;
+    sri:tieneCanton sri:Canton_GUAYAS_SALITRE ;
+    sri:tieneCanton sri:Canton_GUAYAS_SAMBORONDON ;
+    sri:tieneCanton sri:Canton_GUAYAS_SANTA_LUCIA ;
+    sri:tieneCanton sri:Canton_GUAYAS_SAN_JACINTO_DE_YAGUACHI ;
+    sri:tieneCanton sri:Canton_GUAYAS_SIMON_BOLIVAR .
+
+sri:Provincia_IMBABURA a sri:Provincia ;
+    sri:idProvincia "IMBABURA" ;
+    sri:nombreProvincia "IMBABURA" ;
+    sri:tieneCanton sri:Canton_IMBABURA_ANTONIO_ANTE ;
+    sri:tieneCanton sri:Canton_IMBABURA_COTACACHI ;
+    sri:tieneCanton sri:Canton_IMBABURA_IBARRA ;
+    sri:tieneCanton sri:Canton_IMBABURA_OTAVALO ;
+    sri:tieneCanton sri:Canton_IMBABURA_PIMAMPIRO ;
+    sri:tieneCanton sri:Canton_IMBABURA_SAN_MIGUEL_DE_URCUQUI .
+
+sri:Provincia_LOJA a sri:Provincia ;
+    sri:idProvincia "LOJA" ;
+    sri:nombreProvincia "LOJA" ;
+    sri:tieneCanton sri:Canton_LOJA_CALVAS ;
+    sri:tieneCanton sri:Canton_LOJA_CATAMAYO ;
+    sri:tieneCanton sri:Canton_LOJA_CELICA ;
+    sri:tieneCanton sri:Canton_LOJA_CHAGUARPAMBA ;
+    sri:tieneCanton sri:Canton_LOJA_ESPINDOLA ;
+    sri:tieneCanton sri:Canton_LOJA_GONZANAMA ;
+    sri:tieneCanton sri:Canton_LOJA_LOJA ;
+    sri:tieneCanton sri:Canton_LOJA_MACARA ;
+    sri:tieneCanton sri:Canton_LOJA_OLMEDO ;
+    sri:tieneCanton sri:Canton_LOJA_PALTAS ;
+    sri:tieneCanton sri:Canton_LOJA_PINDAL ;
+    sri:tieneCanton sri:Canton_LOJA_PUYANGO ;
+    sri:tieneCanton sri:Canton_LOJA_QUILANGA ;
+    sri:tieneCanton sri:Canton_LOJA_SARAGURO ;
+    sri:tieneCanton sri:Canton_LOJA_SOZORANGA ;
+    sri:tieneCanton sri:Canton_LOJA_ZAPOTILLO .
+
+sri:Provincia_LOS_RIOS a sri:Provincia ;
+    sri:idProvincia "LOS_RIOS" ;
+    sri:nombreProvincia "LOS RIOS" ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_BABA ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_BABAHOYO ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_BUENA_FE ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_MOCACHE ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_MONTALVO ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_PALENQUE ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_PUEBLO_VIEJO ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_QUEVEDO ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_QUINSALOMA ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_URDANETA ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_VALENCIA ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_VENTANAS ;
+    sri:tieneCanton sri:Canton_LOS_RIOS_VINCES .
+
+sri:Provincia_MANABI a sri:Provincia ;
+    sri:idProvincia "MANABI" ;
+    sri:nombreProvincia "MANABI" ;
+    sri:tieneCanton sri:Canton_MANABI_24_DE_MAYO ;
+    sri:tieneCanton sri:Canton_MANABI_BOLIVAR ;
+    sri:tieneCanton sri:Canton_MANABI_CHONE ;
+    sri:tieneCanton sri:Canton_MANABI_EL_CARMEN ;
+    sri:tieneCanton sri:Canton_MANABI_FLAVIO_ALFARO ;
+    sri:tieneCanton sri:Canton_MANABI_JAMA ;
+    sri:tieneCanton sri:Canton_MANABI_JARAMIJO ;
+    sri:tieneCanton sri:Canton_MANABI_JIPIJAPA ;
+    sri:tieneCanton sri:Canton_MANABI_JUNIN ;
+    sri:tieneCanton sri:Canton_MANABI_MANTA ;
+    sri:tieneCanton sri:Canton_MANABI_MONTECRISTI ;
+    sri:tieneCanton sri:Canton_MANABI_OLMEDO ;
+    sri:tieneCanton sri:Canton_MANABI_PAJAN ;
+    sri:tieneCanton sri:Canton_MANABI_PEDERNALES ;
+    sri:tieneCanton sri:Canton_MANABI_PICHINCHA ;
+    sri:tieneCanton sri:Canton_MANABI_PORTOVIEJO ;
+    sri:tieneCanton sri:Canton_MANABI_PUERTO_LOPEZ ;
+    sri:tieneCanton sri:Canton_MANABI_ROCAFUERTE ;
+    sri:tieneCanton sri:Canton_MANABI_SANTA_ANA ;
+    sri:tieneCanton sri:Canton_MANABI_SAN_VICENTE ;
+    sri:tieneCanton sri:Canton_MANABI_SUCRE ;
+    sri:tieneCanton sri:Canton_MANABI_TOSAGUA .
+
+sri:Provincia_MORONA_SANTIAGO a sri:Provincia ;
+    sri:idProvincia "MORONA_SANTIAGO" ;
+    sri:nombreProvincia "MORONA SANTIAGO" ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_GUALAQUIZA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_HUAMBOYA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_LIMON_INDANZA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_LOGRONO ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_MORONA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_PABLO_SEXTO ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_PALORA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_SANTIAGO ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_SAN_JUAN_BOSCO ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_SUCUA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_TAISHA ;
+    sri:tieneCanton sri:Canton_MORONA_SANTIAGO_TIWINTZA .
+
+sri:Provincia_NAPO a sri:Provincia ;
+    sri:idProvincia "NAPO" ;
+    sri:nombreProvincia "NAPO" ;
+    sri:tieneCanton sri:Canton_NAPO_ARCHIDONA ;
+    sri:tieneCanton sri:Canton_NAPO_CARLOS_JULIO_AROSEMENA_TOLA ;
+    sri:tieneCanton sri:Canton_NAPO_EL_CHACO ;
+    sri:tieneCanton sri:Canton_NAPO_QUIJOS ;
+    sri:tieneCanton sri:Canton_NAPO_TENA .
+
+sri:Provincia_ORELLANA a sri:Provincia ;
+    sri:idProvincia "ORELLANA" ;
+    sri:nombreProvincia "ORELLANA" ;
+    sri:tieneCanton sri:Canton_ORELLANA_AGUARICO ;
+    sri:tieneCanton sri:Canton_ORELLANA_LA_JOYA_DE_LOS_SACHAS ;
+    sri:tieneCanton sri:Canton_ORELLANA_LORETO ;
+    sri:tieneCanton sri:Canton_ORELLANA_ORELLANA .
+
+sri:Provincia_PASTAZA a sri:Provincia ;
+    sri:idProvincia "PASTAZA" ;
+    sri:nombreProvincia "PASTAZA" ;
+    sri:tieneCanton sri:Canton_PASTAZA_ARAJUNO ;
+    sri:tieneCanton sri:Canton_PASTAZA_MERA ;
+    sri:tieneCanton sri:Canton_PASTAZA_PASTAZA ;
+    sri:tieneCanton sri:Canton_PASTAZA_SANTA_CLARA .
+
+sri:Provincia_PICHINCHA a sri:Provincia ;
+    sri:idProvincia "PICHINCHA" ;
+    sri:nombreProvincia "PICHINCHA" ;
+    sri:tieneCanton sri:Canton_PICHINCHA_CAYAMBE ;
+    sri:tieneCanton sri:Canton_PICHINCHA_MEJIA ;
+    sri:tieneCanton sri:Canton_PICHINCHA_PEDRO_MONCAYO ;
+    sri:tieneCanton sri:Canton_PICHINCHA_PEDRO_VICENTE_MALDONADO ;
+    sri:tieneCanton sri:Canton_PICHINCHA_PUERTO_QUITO ;
+    sri:tieneCanton sri:Canton_PICHINCHA_QUITO ;
+    sri:tieneCanton sri:Canton_PICHINCHA_RUMINAHUI ;
+    sri:tieneCanton sri:Canton_PICHINCHA_SAN_MIGUEL_DE_LOS_BANCOS .
+
+sri:Provincia_SANTA_ELENA a sri:Provincia ;
+    sri:idProvincia "SANTA_ELENA" ;
+    sri:nombreProvincia "SANTA ELENA" ;
+    sri:tieneCanton sri:Canton_SANTA_ELENA_LA_LIBERTAD ;
+    sri:tieneCanton sri:Canton_SANTA_ELENA_SALINAS ;
+    sri:tieneCanton sri:Canton_SANTA_ELENA_SANTA_ELENA .
+
+sri:Provincia_SANTO_DOMINGO_DE_LOS_TSACHILAS a sri:Provincia ;
+    sri:idProvincia "SANTO_DOMINGO_DE_LOS_TSACHILAS" ;
+    sri:nombreProvincia "SANTO DOMINGO DE LOS TSACHILAS" ;
+    sri:tieneCanton sri:Canton_SANTO_DOMINGO_DE_LOS_TSACHILAS_LA_CONCORDIA ;
+    sri:tieneCanton sri:Canton_SANTO_DOMINGO_DE_LOS_TSACHILAS_SANTO_DOMINGO .
+
+sri:Provincia_SUCUMBIOS a sri:Provincia ;
+    sri:idProvincia "SUCUMBIOS" ;
+    sri:nombreProvincia "SUCUMBIOS" ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_CASCALES ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_CUYABENO ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_GONZALO_PIZARRO ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_LAGO_AGRIO ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_PUTUMAYO ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_SHUSHUFINDI ;
+    sri:tieneCanton sri:Canton_SUCUMBIOS_SUCUMBIOS .
+
+sri:Provincia_TUNGURAHUA a sri:Provincia ;
+    sri:idProvincia "TUNGURAHUA" ;
+    sri:nombreProvincia "TUNGURAHUA" ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_AMBATO ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_BANOS_DE_AGUA_SANTA ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_CEVALLOS ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_MOCHA ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_PATATE ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_QUERO ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_SANTIAGO_DE_PILLARO ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_SAN_PEDRO_DE_PELILEO ;
+    sri:tieneCanton sri:Canton_TUNGURAHUA_TISALEO .
+
+sri:Provincia_ZAMORA_CHINCHIPE a sri:Provincia ;
+    sri:idProvincia "ZAMORA_CHINCHIPE" ;
+    sri:nombreProvincia "ZAMORA CHINCHIPE" ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_CENTINELA_DEL_CONDOR ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_CHINCHIPE ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_EL_PANGUI ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_NANGARITZA ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_PALANDA ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_PAQUISHA ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_YACUAMBI ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_YANTZAZA ;
+    sri:tieneCanton sri:Canton_ZAMORA_CHINCHIPE_ZAMORA .
+
+sri:Sector_A a sri:SectorCIIU ;
+    sri:codigoSector "A" ;
+    sri:nombreSector "Agricultura, ganadería, silvicultura y pesca" .
+
+sri:Sector_B a sri:SectorCIIU ;
+    sri:codigoSector "B" ;
+    sri:nombreSector "Explotación de minas y canteras" .
+
+sri:Sector_C a sri:SectorCIIU ;
+    sri:codigoSector "C" ;
+    sri:nombreSector "Industrias manufactureras" .
+
+sri:Sector_D a sri:SectorCIIU ;
+    sri:codigoSector "D" ;
+    sri:nombreSector "Suministro de electricidad, gas, vapor y aire acondicionado" .
+
+sri:Sector_E a sri:SectorCIIU ;
+    sri:codigoSector "E" ;
+    sri:nombreSector "Distribución de agua; alcantarillado, gestión de desechos y actividades de saneamiento" .
+
+sri:Sector_F a sri:SectorCIIU ;
+    sri:codigoSector "F" ;
+    sri:nombreSector "Construcción" .
+
+sri:Sector_G a sri:SectorCIIU ;
+    sri:codigoSector "G" ;
+    sri:nombreSector "Comercio al por mayor y al por menor; reparación de vehículos automotores y motocicletas" .
+
+sri:Sector_H a sri:SectorCIIU ;
+    sri:codigoSector "H" ;
+    sri:nombreSector "Transporte y almacenamiento" .
+
+sri:Sector_I a sri:SectorCIIU ;
+    sri:codigoSector "I" ;
+    sri:nombreSector "Actividades de alojamiento y de servicio de comidas" .
+
+sri:Sector_J a sri:SectorCIIU ;
+    sri:codigoSector "J" ;
+    sri:nombreSector "Información y comunicación" .
+
+sri:Sector_K a sri:SectorCIIU ;
+    sri:codigoSector "K" ;
+    sri:nombreSector "Actividades financieras y de seguros" .
+
+sri:Sector_L a sri:SectorCIIU ;
+    sri:codigoSector "L" ;
+    sri:nombreSector "Actividades inmobiliarias" .
+
+sri:Sector_M a sri:SectorCIIU ;
+    sri:codigoSector "M" ;
+    sri:nombreSector "Actividades profesionales, científicas y técnicas" .
+
+sri:Sector_N a sri:SectorCIIU ;
+    sri:codigoSector "N" ;
+    sri:nombreSector "Actividades de servicios administrativos y de apoyo" .
+
+sri:Sector_O a sri:SectorCIIU ;
+    sri:codigoSector "O" ;
+    sri:nombreSector "Administración pública y defensa; planes de seguridad social de afiliación obligatoria" .
+
+sri:Sector_P a sri:SectorCIIU ;
+    sri:codigoSector "P" ;
+    sri:nombreSector "Enseñanza" .
+
+sri:Sector_Q a sri:SectorCIIU ;
+    sri:codigoSector "Q" ;
+    sri:nombreSector "Actividades de atención de la salud humana y de asistencia social" .
+
+sri:Sector_R a sri:SectorCIIU ;
+    sri:codigoSector "R" ;
+    sri:nombreSector "Artes, entretenimiento y recreación" .
+
+sri:Sector_S a sri:SectorCIIU ;
+    sri:codigoSector "S" ;
+    sri:nombreSector "Otras actividades de servicios" .
+
+sri:Sector_T a sri:SectorCIIU ;
+    sri:codigoSector "T" ;
+    sri:nombreSector "Actividades de los hogares como empleadores; actividades no diferenciadas de los hogares" .
+
+sri:Sector_U a sri:SectorCIIU ;
+    sri:codigoSector "U" ;
+    sri:nombreSector "Actividades de organizaciones y órganos extraterritoriales" .
+
+sri:Sector_V a sri:SectorCIIU ;
+    sri:codigoSector "V" .
+
+sri:Sector_W a sri:SectorCIIU ;
+    sri:codigoSector "W" .
+
+sri:Sector_X a sri:SectorCIIU ;
+    sri:codigoSector "X" .
+
+sri:Canton_AZUAY_CAMILO_PONCE_ENRIQUEZ a sri:Canton ;
+    sri:idCanton "AZUAY_CAMILO_PONCE_ENRIQUEZ" ;
+    sri:nombreCanton "CAMILO PONCE ENRIQUEZ" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_CHORDELEG a sri:Canton ;
+    sri:idCanton "AZUAY_CHORDELEG" ;
+    sri:nombreCanton "CHORDELEG" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_CUENCA a sri:Canton ;
+    sri:idCanton "AZUAY_CUENCA" ;
+    sri:nombreCanton "CUENCA" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_EL_PAN a sri:Canton ;
+    sri:idCanton "AZUAY_EL_PAN" ;
+    sri:nombreCanton "EL PAN" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_GIRON a sri:Canton ;
+    sri:idCanton "AZUAY_GIRON" ;
+    sri:nombreCanton "GIRON" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_GUACHAPALA a sri:Canton ;
+    sri:idCanton "AZUAY_GUACHAPALA" ;
+    sri:nombreCanton "GUACHAPALA" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_GUALACEO a sri:Canton ;
+    sri:idCanton "AZUAY_GUALACEO" ;
+    sri:nombreCanton "GUALACEO" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_NABON a sri:Canton ;
+    sri:idCanton "AZUAY_NABON" ;
+    sri:nombreCanton "NABON" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_ONA a sri:Canton ;
+    sri:idCanton "AZUAY_ONA" ;
+    sri:nombreCanton "OÑA" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_PAUTE a sri:Canton ;
+    sri:idCanton "AZUAY_PAUTE" ;
+    sri:nombreCanton "PAUTE" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_PUCARA a sri:Canton ;
+    sri:idCanton "AZUAY_PUCARA" ;
+    sri:nombreCanton "PUCARA" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_SANTA_ISABEL a sri:Canton ;
+    sri:idCanton "AZUAY_SANTA_ISABEL" ;
+    sri:nombreCanton "SANTA ISABEL" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_SAN_FERNANDO a sri:Canton ;
+    sri:idCanton "AZUAY_SAN_FERNANDO" ;
+    sri:nombreCanton "SAN FERNANDO" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_SEVILLA_DE_ORO a sri:Canton ;
+    sri:idCanton "AZUAY_SEVILLA_DE_ORO" ;
+    sri:nombreCanton "SEVILLA DE ORO" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_AZUAY_SIGSIG a sri:Canton ;
+    sri:idCanton "AZUAY_SIGSIG" ;
+    sri:nombreCanton "SIGSIG" ;
+    sri:perteneceAProvincia sri:Provincia_AZUAY .
+
+sri:Canton_BOLIVAR_CALUMA a sri:Canton ;
+    sri:idCanton "BOLIVAR_CALUMA" ;
+    sri:nombreCanton "CALUMA" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_BOLIVAR_CHILLANES a sri:Canton ;
+    sri:idCanton "BOLIVAR_CHILLANES" ;
+    sri:nombreCanton "CHILLANES" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_BOLIVAR_CHIMBO a sri:Canton ;
+    sri:idCanton "BOLIVAR_CHIMBO" ;
+    sri:nombreCanton "CHIMBO" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_BOLIVAR_ECHEANDIA a sri:Canton ;
+    sri:idCanton "BOLIVAR_ECHEANDIA" ;
+    sri:nombreCanton "ECHEANDIA" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_BOLIVAR_GUARANDA a sri:Canton ;
+    sri:idCanton "BOLIVAR_GUARANDA" ;
+    sri:nombreCanton "GUARANDA" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_BOLIVAR_LAS_NAVES a sri:Canton ;
+    sri:idCanton "BOLIVAR_LAS_NAVES" ;
+    sri:nombreCanton "LAS NAVES" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_BOLIVAR_SAN_MIGUEL a sri:Canton ;
+    sri:idCanton "BOLIVAR_SAN_MIGUEL" ;
+    sri:nombreCanton "SAN MIGUEL" ;
+    sri:perteneceAProvincia sri:Provincia_BOLIVAR .
+
+sri:Canton_CANAR_AZOGUES a sri:Canton ;
+    sri:idCanton "CANAR_AZOGUES" ;
+    sri:nombreCanton "AZOGUES" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CANAR_BIBLIAN a sri:Canton ;
+    sri:idCanton "CANAR_BIBLIAN" ;
+    sri:nombreCanton "BIBLIAN" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CANAR_CANAR a sri:Canton ;
+    sri:idCanton "CANAR_CANAR" ;
+    sri:nombreCanton "CAÑAR" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CANAR_DELEG a sri:Canton ;
+    sri:idCanton "CANAR_DELEG" ;
+    sri:nombreCanton "DELEG" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CANAR_EL_TAMBO a sri:Canton ;
+    sri:idCanton "CANAR_EL_TAMBO" ;
+    sri:nombreCanton "EL TAMBO" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CANAR_LA_TRONCAL a sri:Canton ;
+    sri:idCanton "CANAR_LA_TRONCAL" ;
+    sri:nombreCanton "LA TRONCAL" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CANAR_SUSCAL a sri:Canton ;
+    sri:idCanton "CANAR_SUSCAL" ;
+    sri:nombreCanton "SUSCAL" ;
+    sri:perteneceAProvincia sri:Provincia_CANAR .
+
+sri:Canton_CARCHI_BOLIVAR a sri:Canton ;
+    sri:idCanton "CARCHI_BOLIVAR" ;
+    sri:nombreCanton "BOLIVAR" ;
+    sri:perteneceAProvincia sri:Provincia_CARCHI .
+
+sri:Canton_CARCHI_ESPEJO a sri:Canton ;
+    sri:idCanton "CARCHI_ESPEJO" ;
+    sri:nombreCanton "ESPEJO" ;
+    sri:perteneceAProvincia sri:Provincia_CARCHI .
+
+sri:Canton_CARCHI_MIRA a sri:Canton ;
+    sri:idCanton "CARCHI_MIRA" ;
+    sri:nombreCanton "MIRA" ;
+    sri:perteneceAProvincia sri:Provincia_CARCHI .
+
+sri:Canton_CARCHI_MONTUFAR a sri:Canton ;
+    sri:idCanton "CARCHI_MONTUFAR" ;
+    sri:nombreCanton "MONTUFAR" ;
+    sri:perteneceAProvincia sri:Provincia_CARCHI .
+
+sri:Canton_CARCHI_SAN_PEDRO_DE_HUACA a sri:Canton ;
+    sri:idCanton "CARCHI_SAN_PEDRO_DE_HUACA" ;
+    sri:nombreCanton "SAN PEDRO DE HUACA" ;
+    sri:perteneceAProvincia sri:Provincia_CARCHI .
+
+sri:Canton_CARCHI_TULCAN a sri:Canton ;
+    sri:idCanton "CARCHI_TULCAN" ;
+    sri:nombreCanton "TULCAN" ;
+    sri:perteneceAProvincia sri:Provincia_CARCHI .
+
+sri:Canton_CHIMBORAZO_ALAUSI a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_ALAUSI" ;
+    sri:nombreCanton "ALAUSI" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_CHAMBO a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_CHAMBO" ;
+    sri:nombreCanton "CHAMBO" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_CHUNCHI a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_CHUNCHI" ;
+    sri:nombreCanton "CHUNCHI" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_COLTA a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_COLTA" ;
+    sri:nombreCanton "COLTA" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_CUMANDA a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_CUMANDA" ;
+    sri:nombreCanton "CUMANDA" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_GUAMOTE a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_GUAMOTE" ;
+    sri:nombreCanton "GUAMOTE" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_GUANO a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_GUANO" ;
+    sri:nombreCanton "GUANO" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_PALLATANGA a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_PALLATANGA" ;
+    sri:nombreCanton "PALLATANGA" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_PENIPE a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_PENIPE" ;
+    sri:nombreCanton "PENIPE" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_CHIMBORAZO_RIOBAMBA a sri:Canton ;
+    sri:idCanton "CHIMBORAZO_RIOBAMBA" ;
+    sri:nombreCanton "RIOBAMBA" ;
+    sri:perteneceAProvincia sri:Provincia_CHIMBORAZO .
+
+sri:Canton_COTOPAXI_LATACUNGA a sri:Canton ;
+    sri:idCanton "COTOPAXI_LATACUNGA" ;
+    sri:nombreCanton "LATACUNGA" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_COTOPAXI_LA_MANA a sri:Canton ;
+    sri:idCanton "COTOPAXI_LA_MANA" ;
+    sri:nombreCanton "LA MANA" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_COTOPAXI_PANGUA a sri:Canton ;
+    sri:idCanton "COTOPAXI_PANGUA" ;
+    sri:nombreCanton "PANGUA" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_COTOPAXI_PUJILI a sri:Canton ;
+    sri:idCanton "COTOPAXI_PUJILI" ;
+    sri:nombreCanton "PUJILI" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_COTOPAXI_SALCEDO a sri:Canton ;
+    sri:idCanton "COTOPAXI_SALCEDO" ;
+    sri:nombreCanton "SALCEDO" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_COTOPAXI_SAQUISILI a sri:Canton ;
+    sri:idCanton "COTOPAXI_SAQUISILI" ;
+    sri:nombreCanton "SAQUISILI" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_COTOPAXI_SIGCHOS a sri:Canton ;
+    sri:idCanton "COTOPAXI_SIGCHOS" ;
+    sri:nombreCanton "SIGCHOS" ;
+    sri:perteneceAProvincia sri:Provincia_COTOPAXI .
+
+sri:Canton_EL_ORO_ARENILLAS a sri:Canton ;
+    sri:idCanton "EL_ORO_ARENILLAS" ;
+    sri:nombreCanton "ARENILLAS" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_ATAHUALPA a sri:Canton ;
+    sri:idCanton "EL_ORO_ATAHUALPA" ;
+    sri:nombreCanton "ATAHUALPA" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_BALSAS a sri:Canton ;
+    sri:idCanton "EL_ORO_BALSAS" ;
+    sri:nombreCanton "BALSAS" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_CHILLA a sri:Canton ;
+    sri:idCanton "EL_ORO_CHILLA" ;
+    sri:nombreCanton "CHILLA" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_EL_GUABO a sri:Canton ;
+    sri:idCanton "EL_ORO_EL_GUABO" ;
+    sri:nombreCanton "EL GUABO" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_HUAQUILLAS a sri:Canton ;
+    sri:idCanton "EL_ORO_HUAQUILLAS" ;
+    sri:nombreCanton "HUAQUILLAS" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_LAS_LAJAS a sri:Canton ;
+    sri:idCanton "EL_ORO_LAS_LAJAS" ;
+    sri:nombreCanton "LAS LAJAS" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_MACHALA a sri:Canton ;
+    sri:idCanton "EL_ORO_MACHALA" ;
+    sri:nombreCanton "MACHALA" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_MARCABELI a sri:Canton ;
+    sri:idCanton "EL_ORO_MARCABELI" ;
+    sri:nombreCanton "MARCABELI" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_PASAJE a sri:Canton ;
+    sri:idCanton "EL_ORO_PASAJE" ;
+    sri:nombreCanton "PASAJE" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_PINAS a sri:Canton ;
+    sri:idCanton "EL_ORO_PINAS" ;
+    sri:nombreCanton "PIÑAS" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_PORTOVELO a sri:Canton ;
+    sri:idCanton "EL_ORO_PORTOVELO" ;
+    sri:nombreCanton "PORTOVELO" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_SANTA_ROSA a sri:Canton ;
+    sri:idCanton "EL_ORO_SANTA_ROSA" ;
+    sri:nombreCanton "SANTA ROSA" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_EL_ORO_ZARUMA a sri:Canton ;
+    sri:idCanton "EL_ORO_ZARUMA" ;
+    sri:nombreCanton "ZARUMA" ;
+    sri:perteneceAProvincia sri:Provincia_EL_ORO .
+
+sri:Canton_ESMERALDAS_ATACAMES a sri:Canton ;
+    sri:idCanton "ESMERALDAS_ATACAMES" ;
+    sri:nombreCanton "ATACAMES" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_ELOY_ALFARO a sri:Canton ;
+    sri:idCanton "ESMERALDAS_ELOY_ALFARO" ;
+    sri:nombreCanton "ELOY ALFARO" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_ESMERALDAS a sri:Canton ;
+    sri:idCanton "ESMERALDAS_ESMERALDAS" ;
+    sri:nombreCanton "ESMERALDAS" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_LA_CONCORDIA a sri:Canton ;
+    sri:idCanton "ESMERALDAS_LA_CONCORDIA" ;
+    sri:nombreCanton "LA CONCORDIA" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_MUISNE a sri:Canton ;
+    sri:idCanton "ESMERALDAS_MUISNE" ;
+    sri:nombreCanton "MUISNE" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_QUININDE a sri:Canton ;
+    sri:idCanton "ESMERALDAS_QUININDE" ;
+    sri:nombreCanton "QUININDE" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_RIO_VERDE a sri:Canton ;
+    sri:idCanton "ESMERALDAS_RIO_VERDE" ;
+    sri:nombreCanton "RIO VERDE" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_ESMERALDAS_SAN_LORENZO a sri:Canton ;
+    sri:idCanton "ESMERALDAS_SAN_LORENZO" ;
+    sri:nombreCanton "SAN LORENZO" ;
+    sri:perteneceAProvincia sri:Provincia_ESMERALDAS .
+
+sri:Canton_GALAPAGOS_ISABELA a sri:Canton ;
+    sri:idCanton "GALAPAGOS_ISABELA" ;
+    sri:nombreCanton "ISABELA" ;
+    sri:perteneceAProvincia sri:Provincia_GALAPAGOS .
+
+sri:Canton_GALAPAGOS_SANTA_CRUZ a sri:Canton ;
+    sri:idCanton "GALAPAGOS_SANTA_CRUZ" ;
+    sri:nombreCanton "SANTA CRUZ" ;
+    sri:perteneceAProvincia sri:Provincia_GALAPAGOS .
+
+sri:Canton_GALAPAGOS_SAN_CRISTOBAL a sri:Canton ;
+    sri:idCanton "GALAPAGOS_SAN_CRISTOBAL" ;
+    sri:nombreCanton "SAN CRISTOBAL" ;
+    sri:perteneceAProvincia sri:Provincia_GALAPAGOS .
+
+sri:Canton_GUAYAS_ALFREDO_BAQUERIZO_MORENO a sri:Canton ;
+    sri:idCanton "GUAYAS_ALFREDO_BAQUERIZO_MORENO" ;
+    sri:nombreCanton "ALFREDO BAQUERIZO MORENO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_BALAO a sri:Canton ;
+    sri:idCanton "GUAYAS_BALAO" ;
+    sri:nombreCanton "BALAO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_BALZAR a sri:Canton ;
+    sri:idCanton "GUAYAS_BALZAR" ;
+    sri:nombreCanton "BALZAR" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_COLIMES a sri:Canton ;
+    sri:idCanton "GUAYAS_COLIMES" ;
+    sri:nombreCanton "COLIMES" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_CORONEL_MARCELINO_MARIDUENA a sri:Canton ;
+    sri:idCanton "GUAYAS_CORONEL_MARCELINO_MARIDUENA" ;
+    sri:nombreCanton "CORONEL MARCELINO MARIDUEÑA" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_DAULE a sri:Canton ;
+    sri:idCanton "GUAYAS_DAULE" ;
+    sri:nombreCanton "DAULE" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_DURAN a sri:Canton ;
+    sri:idCanton "GUAYAS_DURAN" ;
+    sri:nombreCanton "DURAN" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_EL_EMPALME a sri:Canton ;
+    sri:idCanton "GUAYAS_EL_EMPALME" ;
+    sri:nombreCanton "EL EMPALME" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_EL_TRIUNFO a sri:Canton ;
+    sri:idCanton "GUAYAS_EL_TRIUNFO" ;
+    sri:nombreCanton "EL TRIUNFO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_GENERAL_ANTONIO_ELIZALDE a sri:Canton ;
+    sri:idCanton "GUAYAS_GENERAL_ANTONIO_ELIZALDE" ;
+    sri:nombreCanton "GENERAL ANTONIO ELIZALDE" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_GUAYAQUIL a sri:Canton ;
+    sri:idCanton "GUAYAS_GUAYAQUIL" ;
+    sri:nombreCanton "GUAYAQUIL" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_ISIDRO_AYORA a sri:Canton ;
+    sri:idCanton "GUAYAS_ISIDRO_AYORA" ;
+    sri:nombreCanton "ISIDRO AYORA" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_LOMAS_DE_SARGENTILLO a sri:Canton ;
+    sri:idCanton "GUAYAS_LOMAS_DE_SARGENTILLO" ;
+    sri:nombreCanton "LOMAS DE SARGENTILLO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_MILAGRO a sri:Canton ;
+    sri:idCanton "GUAYAS_MILAGRO" ;
+    sri:nombreCanton "MILAGRO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_NARANJAL a sri:Canton ;
+    sri:idCanton "GUAYAS_NARANJAL" ;
+    sri:nombreCanton "NARANJAL" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_NARANJITO a sri:Canton ;
+    sri:idCanton "GUAYAS_NARANJITO" ;
+    sri:nombreCanton "NARANJITO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_NOBOL a sri:Canton ;
+    sri:idCanton "GUAYAS_NOBOL" ;
+    sri:nombreCanton "NOBOL" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_PALESTINA a sri:Canton ;
+    sri:idCanton "GUAYAS_PALESTINA" ;
+    sri:nombreCanton "PALESTINA" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_PEDRO_CARBO a sri:Canton ;
+    sri:idCanton "GUAYAS_PEDRO_CARBO" ;
+    sri:nombreCanton "PEDRO CARBO" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_PLAYAS a sri:Canton ;
+    sri:idCanton "GUAYAS_PLAYAS" ;
+    sri:nombreCanton "PLAYAS" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_SALINAS a sri:Canton ;
+    sri:idCanton "GUAYAS_SALINAS" ;
+    sri:nombreCanton "SALINAS" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_SALITRE a sri:Canton ;
+    sri:idCanton "GUAYAS_SALITRE" ;
+    sri:nombreCanton "SALITRE" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_SAMBORONDON a sri:Canton ;
+    sri:idCanton "GUAYAS_SAMBORONDON" ;
+    sri:nombreCanton "SAMBORONDON" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_SANTA_LUCIA a sri:Canton ;
+    sri:idCanton "GUAYAS_SANTA_LUCIA" ;
+    sri:nombreCanton "SANTA LUCIA" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_SAN_JACINTO_DE_YAGUACHI a sri:Canton ;
+    sri:idCanton "GUAYAS_SAN_JACINTO_DE_YAGUACHI" ;
+    sri:nombreCanton "SAN JACINTO DE YAGUACHI" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_GUAYAS_SIMON_BOLIVAR a sri:Canton ;
+    sri:idCanton "GUAYAS_SIMON_BOLIVAR" ;
+    sri:nombreCanton "SIMON BOLIVAR" ;
+    sri:perteneceAProvincia sri:Provincia_GUAYAS .
+
+sri:Canton_IMBABURA_ANTONIO_ANTE a sri:Canton ;
+    sri:idCanton "IMBABURA_ANTONIO_ANTE" ;
+    sri:nombreCanton "ANTONIO ANTE" ;
+    sri:perteneceAProvincia sri:Provincia_IMBABURA .
+
+sri:Canton_IMBABURA_COTACACHI a sri:Canton ;
+    sri:idCanton "IMBABURA_COTACACHI" ;
+    sri:nombreCanton "COTACACHI" ;
+    sri:perteneceAProvincia sri:Provincia_IMBABURA .
+
+sri:Canton_IMBABURA_IBARRA a sri:Canton ;
+    sri:idCanton "IMBABURA_IBARRA" ;
+    sri:nombreCanton "IBARRA" ;
+    sri:perteneceAProvincia sri:Provincia_IMBABURA .
+
+sri:Canton_IMBABURA_OTAVALO a sri:Canton ;
+    sri:idCanton "IMBABURA_OTAVALO" ;
+    sri:nombreCanton "OTAVALO" ;
+    sri:perteneceAProvincia sri:Provincia_IMBABURA .
+
+sri:Canton_IMBABURA_PIMAMPIRO a sri:Canton ;
+    sri:idCanton "IMBABURA_PIMAMPIRO" ;
+    sri:nombreCanton "PIMAMPIRO" ;
+    sri:perteneceAProvincia sri:Provincia_IMBABURA .
+
+sri:Canton_IMBABURA_SAN_MIGUEL_DE_URCUQUI a sri:Canton ;
+    sri:idCanton "IMBABURA_SAN_MIGUEL_DE_URCUQUI" ;
+    sri:nombreCanton "SAN MIGUEL DE URCUQUI" ;
+    sri:perteneceAProvincia sri:Provincia_IMBABURA .
+
+sri:Canton_LOJA_CALVAS a sri:Canton ;
+    sri:idCanton "LOJA_CALVAS" ;
+    sri:nombreCanton "CALVAS" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_CATAMAYO a sri:Canton ;
+    sri:idCanton "LOJA_CATAMAYO" ;
+    sri:nombreCanton "CATAMAYO" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_CELICA a sri:Canton ;
+    sri:idCanton "LOJA_CELICA" ;
+    sri:nombreCanton "CELICA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_CHAGUARPAMBA a sri:Canton ;
+    sri:idCanton "LOJA_CHAGUARPAMBA" ;
+    sri:nombreCanton "CHAGUARPAMBA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_ESPINDOLA a sri:Canton ;
+    sri:idCanton "LOJA_ESPINDOLA" ;
+    sri:nombreCanton "ESPINDOLA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_GONZANAMA a sri:Canton ;
+    sri:idCanton "LOJA_GONZANAMA" ;
+    sri:nombreCanton "GONZANAMA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_LOJA a sri:Canton ;
+    sri:idCanton "LOJA_LOJA" ;
+    sri:nombreCanton "LOJA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_MACARA a sri:Canton ;
+    sri:idCanton "LOJA_MACARA" ;
+    sri:nombreCanton "MACARA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_OLMEDO a sri:Canton ;
+    sri:idCanton "LOJA_OLMEDO" ;
+    sri:nombreCanton "OLMEDO" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_PALTAS a sri:Canton ;
+    sri:idCanton "LOJA_PALTAS" ;
+    sri:nombreCanton "PALTAS" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_PINDAL a sri:Canton ;
+    sri:idCanton "LOJA_PINDAL" ;
+    sri:nombreCanton "PINDAL" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_PUYANGO a sri:Canton ;
+    sri:idCanton "LOJA_PUYANGO" ;
+    sri:nombreCanton "PUYANGO" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_QUILANGA a sri:Canton ;
+    sri:idCanton "LOJA_QUILANGA" ;
+    sri:nombreCanton "QUILANGA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_SARAGURO a sri:Canton ;
+    sri:idCanton "LOJA_SARAGURO" ;
+    sri:nombreCanton "SARAGURO" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_SOZORANGA a sri:Canton ;
+    sri:idCanton "LOJA_SOZORANGA" ;
+    sri:nombreCanton "SOZORANGA" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOJA_ZAPOTILLO a sri:Canton ;
+    sri:idCanton "LOJA_ZAPOTILLO" ;
+    sri:nombreCanton "ZAPOTILLO" ;
+    sri:perteneceAProvincia sri:Provincia_LOJA .
+
+sri:Canton_LOS_RIOS_BABA a sri:Canton ;
+    sri:idCanton "LOS_RIOS_BABA" ;
+    sri:nombreCanton "BABA" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_BABAHOYO a sri:Canton ;
+    sri:idCanton "LOS_RIOS_BABAHOYO" ;
+    sri:nombreCanton "BABAHOYO" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_BUENA_FE a sri:Canton ;
+    sri:idCanton "LOS_RIOS_BUENA_FE" ;
+    sri:nombreCanton "BUENA FE" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_MOCACHE a sri:Canton ;
+    sri:idCanton "LOS_RIOS_MOCACHE" ;
+    sri:nombreCanton "MOCACHE" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_MONTALVO a sri:Canton ;
+    sri:idCanton "LOS_RIOS_MONTALVO" ;
+    sri:nombreCanton "MONTALVO" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_PALENQUE a sri:Canton ;
+    sri:idCanton "LOS_RIOS_PALENQUE" ;
+    sri:nombreCanton "PALENQUE" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_PUEBLO_VIEJO a sri:Canton ;
+    sri:idCanton "LOS_RIOS_PUEBLO_VIEJO" ;
+    sri:nombreCanton "PUEBLO VIEJO" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_QUEVEDO a sri:Canton ;
+    sri:idCanton "LOS_RIOS_QUEVEDO" ;
+    sri:nombreCanton "QUEVEDO" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_QUINSALOMA a sri:Canton ;
+    sri:idCanton "LOS_RIOS_QUINSALOMA" ;
+    sri:nombreCanton "QUINSALOMA" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_URDANETA a sri:Canton ;
+    sri:idCanton "LOS_RIOS_URDANETA" ;
+    sri:nombreCanton "URDANETA" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_VALENCIA a sri:Canton ;
+    sri:idCanton "LOS_RIOS_VALENCIA" ;
+    sri:nombreCanton "VALENCIA" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_VENTANAS a sri:Canton ;
+    sri:idCanton "LOS_RIOS_VENTANAS" ;
+    sri:nombreCanton "VENTANAS" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_LOS_RIOS_VINCES a sri:Canton ;
+    sri:idCanton "LOS_RIOS_VINCES" ;
+    sri:nombreCanton "VINCES" ;
+    sri:perteneceAProvincia sri:Provincia_LOS_RIOS .
+
+sri:Canton_MANABI_24_DE_MAYO a sri:Canton ;
+    sri:idCanton "MANABI_24_DE_MAYO" ;
+    sri:nombreCanton "24 DE MAYO" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_BOLIVAR a sri:Canton ;
+    sri:idCanton "MANABI_BOLIVAR" ;
+    sri:nombreCanton "BOLIVAR" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_CHONE a sri:Canton ;
+    sri:idCanton "MANABI_CHONE" ;
+    sri:nombreCanton "CHONE" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_EL_CARMEN a sri:Canton ;
+    sri:idCanton "MANABI_EL_CARMEN" ;
+    sri:nombreCanton "EL CARMEN" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_FLAVIO_ALFARO a sri:Canton ;
+    sri:idCanton "MANABI_FLAVIO_ALFARO" ;
+    sri:nombreCanton "FLAVIO ALFARO" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_JAMA a sri:Canton ;
+    sri:idCanton "MANABI_JAMA" ;
+    sri:nombreCanton "JAMA" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_JARAMIJO a sri:Canton ;
+    sri:idCanton "MANABI_JARAMIJO" ;
+    sri:nombreCanton "JARAMIJO" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_JIPIJAPA a sri:Canton ;
+    sri:idCanton "MANABI_JIPIJAPA" ;
+    sri:nombreCanton "JIPIJAPA" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_JUNIN a sri:Canton ;
+    sri:idCanton "MANABI_JUNIN" ;
+    sri:nombreCanton "JUNIN" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_MANTA a sri:Canton ;
+    sri:idCanton "MANABI_MANTA" ;
+    sri:nombreCanton "MANTA" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_MONTECRISTI a sri:Canton ;
+    sri:idCanton "MANABI_MONTECRISTI" ;
+    sri:nombreCanton "MONTECRISTI" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_OLMEDO a sri:Canton ;
+    sri:idCanton "MANABI_OLMEDO" ;
+    sri:nombreCanton "OLMEDO" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_PAJAN a sri:Canton ;
+    sri:idCanton "MANABI_PAJAN" ;
+    sri:nombreCanton "PAJAN" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_PEDERNALES a sri:Canton ;
+    sri:idCanton "MANABI_PEDERNALES" ;
+    sri:nombreCanton "PEDERNALES" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_PICHINCHA a sri:Canton ;
+    sri:idCanton "MANABI_PICHINCHA" ;
+    sri:nombreCanton "PICHINCHA" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_PORTOVIEJO a sri:Canton ;
+    sri:idCanton "MANABI_PORTOVIEJO" ;
+    sri:nombreCanton "PORTOVIEJO" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_PUERTO_LOPEZ a sri:Canton ;
+    sri:idCanton "MANABI_PUERTO_LOPEZ" ;
+    sri:nombreCanton "PUERTO LOPEZ" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_ROCAFUERTE a sri:Canton ;
+    sri:idCanton "MANABI_ROCAFUERTE" ;
+    sri:nombreCanton "ROCAFUERTE" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_SANTA_ANA a sri:Canton ;
+    sri:idCanton "MANABI_SANTA_ANA" ;
+    sri:nombreCanton "SANTA ANA" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_SAN_VICENTE a sri:Canton ;
+    sri:idCanton "MANABI_SAN_VICENTE" ;
+    sri:nombreCanton "SAN VICENTE" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_SUCRE a sri:Canton ;
+    sri:idCanton "MANABI_SUCRE" ;
+    sri:nombreCanton "SUCRE" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MANABI_TOSAGUA a sri:Canton ;
+    sri:idCanton "MANABI_TOSAGUA" ;
+    sri:nombreCanton "TOSAGUA" ;
+    sri:perteneceAProvincia sri:Provincia_MANABI .
+
+sri:Canton_MORONA_SANTIAGO_GUALAQUIZA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_GUALAQUIZA" ;
+    sri:nombreCanton "GUALAQUIZA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_HUAMBOYA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_HUAMBOYA" ;
+    sri:nombreCanton "HUAMBOYA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_LIMON_INDANZA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_LIMON_INDANZA" ;
+    sri:nombreCanton "LIMON - INDANZA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_LOGRONO a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_LOGRONO" ;
+    sri:nombreCanton "LOGROÑO" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_MORONA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_MORONA" ;
+    sri:nombreCanton "MORONA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_PABLO_SEXTO a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_PABLO_SEXTO" ;
+    sri:nombreCanton "PABLO SEXTO" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_PALORA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_PALORA" ;
+    sri:nombreCanton "PALORA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_SANTIAGO a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_SANTIAGO" ;
+    sri:nombreCanton "SANTIAGO" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_SAN_JUAN_BOSCO a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_SAN_JUAN_BOSCO" ;
+    sri:nombreCanton "SAN JUAN BOSCO" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_SUCUA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_SUCUA" ;
+    sri:nombreCanton "SUCUA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_TAISHA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_TAISHA" ;
+    sri:nombreCanton "TAISHA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_MORONA_SANTIAGO_TIWINTZA a sri:Canton ;
+    sri:idCanton "MORONA_SANTIAGO_TIWINTZA" ;
+    sri:nombreCanton "TIWINTZA" ;
+    sri:perteneceAProvincia sri:Provincia_MORONA_SANTIAGO .
+
+sri:Canton_NAPO_ARCHIDONA a sri:Canton ;
+    sri:idCanton "NAPO_ARCHIDONA" ;
+    sri:nombreCanton "ARCHIDONA" ;
+    sri:perteneceAProvincia sri:Provincia_NAPO .
+
+sri:Canton_NAPO_CARLOS_JULIO_AROSEMENA_TOLA a sri:Canton ;
+    sri:idCanton "NAPO_CARLOS_JULIO_AROSEMENA_TOLA" ;
+    sri:nombreCanton "CARLOS JULIO AROSEMENA TOLA" ;
+    sri:perteneceAProvincia sri:Provincia_NAPO .
+
+sri:Canton_NAPO_EL_CHACO a sri:Canton ;
+    sri:idCanton "NAPO_EL_CHACO" ;
+    sri:nombreCanton "EL CHACO" ;
+    sri:perteneceAProvincia sri:Provincia_NAPO .
+
+sri:Canton_NAPO_QUIJOS a sri:Canton ;
+    sri:idCanton "NAPO_QUIJOS" ;
+    sri:nombreCanton "QUIJOS" ;
+    sri:perteneceAProvincia sri:Provincia_NAPO .
+
+sri:Canton_NAPO_TENA a sri:Canton ;
+    sri:idCanton "NAPO_TENA" ;
+    sri:nombreCanton "TENA" ;
+    sri:perteneceAProvincia sri:Provincia_NAPO .
+
+sri:Canton_ORELLANA_AGUARICO a sri:Canton ;
+    sri:idCanton "ORELLANA_AGUARICO" ;
+    sri:nombreCanton "AGUARICO" ;
+    sri:perteneceAProvincia sri:Provincia_ORELLANA .
+
+sri:Canton_ORELLANA_LA_JOYA_DE_LOS_SACHAS a sri:Canton ;
+    sri:idCanton "ORELLANA_LA_JOYA_DE_LOS_SACHAS" ;
+    sri:nombreCanton "LA JOYA DE LOS SACHAS" ;
+    sri:perteneceAProvincia sri:Provincia_ORELLANA .
+
+sri:Canton_ORELLANA_LORETO a sri:Canton ;
+    sri:idCanton "ORELLANA_LORETO" ;
+    sri:nombreCanton "LORETO" ;
+    sri:perteneceAProvincia sri:Provincia_ORELLANA .
+
+sri:Canton_ORELLANA_ORELLANA a sri:Canton ;
+    sri:idCanton "ORELLANA_ORELLANA" ;
+    sri:nombreCanton "ORELLANA" ;
+    sri:perteneceAProvincia sri:Provincia_ORELLANA .
+
+sri:Canton_PASTAZA_ARAJUNO a sri:Canton ;
+    sri:idCanton "PASTAZA_ARAJUNO" ;
+    sri:nombreCanton "ARAJUNO" ;
+    sri:perteneceAProvincia sri:Provincia_PASTAZA .
+
+sri:Canton_PASTAZA_MERA a sri:Canton ;
+    sri:idCanton "PASTAZA_MERA" ;
+    sri:nombreCanton "MERA" ;
+    sri:perteneceAProvincia sri:Provincia_PASTAZA .
+
+sri:Canton_PASTAZA_PASTAZA a sri:Canton ;
+    sri:idCanton "PASTAZA_PASTAZA" ;
+    sri:nombreCanton "PASTAZA" ;
+    sri:perteneceAProvincia sri:Provincia_PASTAZA .
+
+sri:Canton_PASTAZA_SANTA_CLARA a sri:Canton ;
+    sri:idCanton "PASTAZA_SANTA_CLARA" ;
+    sri:nombreCanton "SANTA CLARA" ;
+    sri:perteneceAProvincia sri:Provincia_PASTAZA .
+
+sri:Canton_PICHINCHA_CAYAMBE a sri:Canton ;
+    sri:idCanton "PICHINCHA_CAYAMBE" ;
+    sri:nombreCanton "CAYAMBE" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_MEJIA a sri:Canton ;
+    sri:idCanton "PICHINCHA_MEJIA" ;
+    sri:nombreCanton "MEJIA" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_PEDRO_MONCAYO a sri:Canton ;
+    sri:idCanton "PICHINCHA_PEDRO_MONCAYO" ;
+    sri:nombreCanton "PEDRO MONCAYO" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_PEDRO_VICENTE_MALDONADO a sri:Canton ;
+    sri:idCanton "PICHINCHA_PEDRO_VICENTE_MALDONADO" ;
+    sri:nombreCanton "PEDRO VICENTE MALDONADO" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_PUERTO_QUITO a sri:Canton ;
+    sri:idCanton "PICHINCHA_PUERTO_QUITO" ;
+    sri:nombreCanton "PUERTO QUITO" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_QUITO a sri:Canton ;
+    sri:idCanton "PICHINCHA_QUITO" ;
+    sri:nombreCanton "QUITO" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_RUMINAHUI a sri:Canton ;
+    sri:idCanton "PICHINCHA_RUMINAHUI" ;
+    sri:nombreCanton "RUMIÑAHUI" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_PICHINCHA_SAN_MIGUEL_DE_LOS_BANCOS a sri:Canton ;
+    sri:idCanton "PICHINCHA_SAN_MIGUEL_DE_LOS_BANCOS" ;
+    sri:nombreCanton "SAN MIGUEL DE LOS BANCOS" ;
+    sri:perteneceAProvincia sri:Provincia_PICHINCHA .
+
+sri:Canton_SANTA_ELENA_LA_LIBERTAD a sri:Canton ;
+    sri:idCanton "SANTA_ELENA_LA_LIBERTAD" ;
+    sri:nombreCanton "LA LIBERTAD" ;
+    sri:perteneceAProvincia sri:Provincia_SANTA_ELENA .
+
+sri:Canton_SANTA_ELENA_SALINAS a sri:Canton ;
+    sri:idCanton "SANTA_ELENA_SALINAS" ;
+    sri:nombreCanton "SALINAS" ;
+    sri:perteneceAProvincia sri:Provincia_SANTA_ELENA .
+
+sri:Canton_SANTA_ELENA_SANTA_ELENA a sri:Canton ;
+    sri:idCanton "SANTA_ELENA_SANTA_ELENA" ;
+    sri:nombreCanton "SANTA ELENA" ;
+    sri:perteneceAProvincia sri:Provincia_SANTA_ELENA .
+
+sri:Canton_SANTO_DOMINGO_DE_LOS_TSACHILAS_LA_CONCORDIA a sri:Canton ;
+    sri:idCanton "SANTO_DOMINGO_DE_LOS_TSACHILAS_LA_CONCORDIA" ;
+    sri:nombreCanton "LA CONCORDIA" ;
+    sri:perteneceAProvincia sri:Provincia_SANTO_DOMINGO_DE_LOS_TSACHILAS .
+
+sri:Canton_SANTO_DOMINGO_DE_LOS_TSACHILAS_SANTO_DOMINGO a sri:Canton ;
+    sri:idCanton "SANTO_DOMINGO_DE_LOS_TSACHILAS_SANTO_DOMINGO" ;
+    sri:nombreCanton "SANTO DOMINGO" ;
+    sri:perteneceAProvincia sri:Provincia_SANTO_DOMINGO_DE_LOS_TSACHILAS .
+
+sri:Canton_SUCUMBIOS_CASCALES a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_CASCALES" ;
+    sri:nombreCanton "CASCALES" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_SUCUMBIOS_CUYABENO a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_CUYABENO" ;
+    sri:nombreCanton "CUYABENO" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_SUCUMBIOS_GONZALO_PIZARRO a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_GONZALO_PIZARRO" ;
+    sri:nombreCanton "GONZALO PIZARRO" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_SUCUMBIOS_LAGO_AGRIO a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_LAGO_AGRIO" ;
+    sri:nombreCanton "LAGO AGRIO" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_SUCUMBIOS_PUTUMAYO a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_PUTUMAYO" ;
+    sri:nombreCanton "PUTUMAYO" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_SUCUMBIOS_SHUSHUFINDI a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_SHUSHUFINDI" ;
+    sri:nombreCanton "SHUSHUFINDI" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_SUCUMBIOS_SUCUMBIOS a sri:Canton ;
+    sri:idCanton "SUCUMBIOS_SUCUMBIOS" ;
+    sri:nombreCanton "SUCUMBIOS" ;
+    sri:perteneceAProvincia sri:Provincia_SUCUMBIOS .
+
+sri:Canton_TUNGURAHUA_AMBATO a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_AMBATO" ;
+    sri:nombreCanton "AMBATO" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_BANOS_DE_AGUA_SANTA a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_BANOS_DE_AGUA_SANTA" ;
+    sri:nombreCanton "BAÑOS DE AGUA SANTA" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_CEVALLOS a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_CEVALLOS" ;
+    sri:nombreCanton "CEVALLOS" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_MOCHA a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_MOCHA" ;
+    sri:nombreCanton "MOCHA" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_PATATE a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_PATATE" ;
+    sri:nombreCanton "PATATE" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_QUERO a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_QUERO" ;
+    sri:nombreCanton "QUERO" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_SANTIAGO_DE_PILLARO a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_SANTIAGO_DE_PILLARO" ;
+    sri:nombreCanton "SANTIAGO DE PILLARO" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_SAN_PEDRO_DE_PELILEO a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_SAN_PEDRO_DE_PELILEO" ;
+    sri:nombreCanton "SAN PEDRO DE PELILEO" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_TUNGURAHUA_TISALEO a sri:Canton ;
+    sri:idCanton "TUNGURAHUA_TISALEO" ;
+    sri:nombreCanton "TISALEO" ;
+    sri:perteneceAProvincia sri:Provincia_TUNGURAHUA .
+
+sri:Canton_ZAMORA_CHINCHIPE_CENTINELA_DEL_CONDOR a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_CENTINELA_DEL_CONDOR" ;
+    sri:nombreCanton "CENTINELA DEL CONDOR" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_CHINCHIPE a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_CHINCHIPE" ;
+    sri:nombreCanton "CHINCHIPE" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_EL_PANGUI a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_EL_PANGUI" ;
+    sri:nombreCanton "EL PANGUI" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_NANGARITZA a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_NANGARITZA" ;
+    sri:nombreCanton "NANGARITZA" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_PALANDA a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_PALANDA" ;
+    sri:nombreCanton "PALANDA" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_PAQUISHA a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_PAQUISHA" ;
+    sri:nombreCanton "PAQUISHA" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_YACUAMBI a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_YACUAMBI" ;
+    sri:nombreCanton "YACUAMBI" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_YANTZAZA a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_YANTZAZA" ;
+    sri:nombreCanton "YANTZAZA" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+
+sri:Canton_ZAMORA_CHINCHIPE_ZAMORA a sri:Canton ;
+    sri:idCanton "ZAMORA_CHINCHIPE_ZAMORA" ;
+    sri:nombreCanton "ZAMORA" ;
+    sri:perteneceAProvincia sri:Provincia_ZAMORA_CHINCHIPE .
+

@@ -1,0 +1,312 @@
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix sri:    <http://example.org/ec/sri-territorial/> .
+@prefix schema: <https://schema.org/> .
+@prefix dbo:    <http://dbpedia.org/ontology/> .
+@prefix sosa:   <http://www.w3.org/ns/sosa/> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+
+# =====================================================================
+# ESQUEMA RDF: Grafo de conocimiento económico-territorial del Ecuador
+# Define clases y propiedades; no contiene instancias.
+# Vocabularios reutilizados: schema (schema.org), dbo (DBpedia Ontology),
+# sosa (SOSA/SSN, W3C) y skos (SKOS, W3C). Espacio de nombres propio: sri.
+# Los términos externos NO se redefinen: solo se referencian por su URI.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# JERARQUÍA TERRITORIAL
+# REUTILIZACIÓN DIRECTA: sri:DivisionTerritorial (concepto genérico de
+# unidad administrativa) se sustituye por schema:AdministrativeArea.
+# Se elimina la definición propia.
+# ---------------------------------------------------------------------
+
+# MER: PROVINCIA. ESPECIALIZACIÓN de dbo:Province.
+sri:Provincia a owl:Class ;
+    rdfs:subClassOf dbo:Province , schema:AdministrativeArea ;
+    rdfs:label "Provincia"@es ;
+    rdfs:comment "Unidad administrativa de nivel intermedio del Ecuador."@es .
+
+# MER: CANTON. ESPECIALIZACIÓN de dbo:Canton.
+sri:Canton a owl:Class ;
+    rdfs:subClassOf dbo:Canton , schema:AdministrativeArea ;
+    rdfs:label "Cantón"@es ;
+    rdfs:comment "Unidad administrativa menor que pertenece a una provincia."@es .
+
+# ---------------------------------------------------------------------
+# CLASES DE DOMINIO
+# ---------------------------------------------------------------------
+
+# MER: SECTOR_CIIU. ESPECIALIZACIÓN de skos:Concept.
+sri:SectorCIIU a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Sector CIIU"@es ;
+    rdfs:comment "Categoría de actividad económica según CIIU nivel 1."@es .
+
+# MER: REGISTRO_VENTA_MENSUAL. TÉRMINO PROPIO (sin equivalente adecuado).
+sri:RegistroVentaMensual a owl:Class ;
+    rdfs:label "Registro de Venta Mensual"@es ;
+    rdfs:comment "Ventas declaradas de un sector en un cantón durante un mes."@es .
+
+# MER: POBLACION_CENSAL. TÉRMINO PROPIO.
+sri:PoblacionCensal a owl:Class ;
+    rdfs:label "Población Censal"@es ;
+    rdfs:comment "Población de un cantón según un censo oficial."@es .
+
+# MER: OBSERVACION_CLIMATICA. ESPECIALIZACIÓN de sosa:Observation.
+sri:ObservacionClimatica a owl:Class ;
+    rdfs:subClassOf sosa:Observation ;
+    rdfs:label "Observación Climática"@es ;
+    rdfs:comment "Resumen mensual del clima de la capital de una provincia."@es .
+
+# MER: INDICADOR_MACRO. TÉRMINO PROPIO, con subclases por indicador.
+sri:IndicadorMacro a owl:Class ;
+    rdfs:label "Indicador Macroeconómico"@es ;
+    rdfs:comment "Valor anual de un indicador macroeconómico nacional."@es .
+
+sri:RentaPetrolera a owl:Class ;
+    rdfs:subClassOf sri:IndicadorMacro ;
+    rdfs:label "Renta Petrolera"@es ;
+    rdfs:comment "Renta petrolera como porcentaje del PIB (NY.GDP.PETR.RT.ZS)."@es .
+
+sri:Inflacion a owl:Class ;
+    rdfs:subClassOf sri:IndicadorMacro ;
+    rdfs:label "Inflación"@es ;
+    rdfs:comment "Inflación anual de precios al consumidor (FP.CPI.TOTL.ZG)."@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE OBJETO (relaciones del MER)
+# ---------------------------------------------------------------------
+
+# MER: PROVINCIA "tiene" CANTON. ESPECIALIZACIÓN de schema:containsPlace.
+sri:tieneCanton a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:containsPlace ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range sri:Canton ;
+    rdfs:label "tiene cantón"@es .
+
+# MER: relación inversa. ESPECIALIZACIÓN de schema:containedInPlace.
+sri:perteneceAProvincia a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:containedInPlace ;
+    rdfs:domain sri:Canton ;
+    rdfs:range sri:Provincia ;
+    owl:inverseOf sri:tieneCanton ;
+    rdfs:label "pertenece a provincia"@es .
+
+# MER: CANTON "registra" REGISTRO_VENTA_MENSUAL. PROPIA.
+sri:tieneRegistroVentaMensual a owl:ObjectProperty ;
+    rdfs:domain sri:Canton ;
+    rdfs:range sri:RegistroVentaMensual ;
+    rdfs:label "tiene registro de venta mensual"@es .
+
+# MER: SECTOR_CIIU "clasifica" REGISTRO_VENTA_MENSUAL. PROPIA.
+sri:correspondeASector a owl:ObjectProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range sri:SectorCIIU ;
+    rdfs:label "corresponde a sector"@es .
+
+# MER: CANTON "reporta" POBLACION_CENSAL. PROPIA.
+sri:tienePoblacionCensal a owl:ObjectProperty ;
+    rdfs:domain sri:Canton ;
+    rdfs:range sri:PoblacionCensal ;
+    rdfs:label "tiene población censal"@es .
+
+# MER: PROVINCIA "observa" OBSERVACION_CLIMATICA. PROPIA.
+sri:observaClima a owl:ObjectProperty ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range sri:ObservacionClimatica ;
+    rdfs:label "observa clima"@es .
+
+# NOTA: la relación derivada coincide_en_anio (REGISTRO_VENTA_MENSUAL e
+# INDICADOR_MACRO) no se almacena como propiedad. Se obtiene en consulta
+# SPARQL comparando sri:anio con sri:anioIndicador.
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: Provincia
+# ---------------------------------------------------------------------
+
+# MER: id_provincia. ESPECIALIZACIÓN de schema:identifier.
+sri:idProvincia a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:identifier ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range xsd:string ;
+    rdfs:label "identificador de provincia"@es .
+
+# MER: nombre_provincia. ESPECIALIZACIÓN de schema:name.
+sri:nombreProvincia a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:name ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range xsd:string ;
+    rdfs:label "nombre de provincia"@es .
+
+# MER: capital, latitud_capital, longitud_capital. PROPIAS.
+sri:nombreCapital a owl:DatatypeProperty ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range xsd:string ;
+    rdfs:label "capital de la provincia"@es .
+
+sri:latitudCapital a owl:DatatypeProperty ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "latitud de la capital"@es .
+
+sri:longitudCapital a owl:DatatypeProperty ;
+    rdfs:domain sri:Provincia ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "longitud de la capital"@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: Cantón
+# ---------------------------------------------------------------------
+
+# MER: id_canton. ESPECIALIZACIÓN de schema:identifier.
+sri:idCanton a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:identifier ;
+    rdfs:domain sri:Canton ;
+    rdfs:range xsd:string ;
+    rdfs:label "identificador de cantón"@es .
+
+# MER: nombre_canton. ESPECIALIZACIÓN de schema:name.
+sri:nombreCanton a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:name ;
+    rdfs:domain sri:Canton ;
+    rdfs:range xsd:string ;
+    rdfs:label "nombre de cantón"@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: Sector CIIU
+# ---------------------------------------------------------------------
+
+# MER: codigo_sector. ESPECIALIZACIÓN de schema:identifier.
+sri:codigoSector a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:identifier ;
+    rdfs:domain sri:SectorCIIU ;
+    rdfs:range xsd:string ;
+    rdfs:label "código de sector"@es .
+
+# MER: nombre_sector. ESPECIALIZACIÓN de schema:name.
+sri:nombreSector a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:name ;
+    rdfs:domain sri:SectorCIIU ;
+    rdfs:range xsd:string ;
+    rdfs:label "nombre de sector"@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: RegistroVentaMensual (todas propias)
+# ---------------------------------------------------------------------
+sri:anio a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "año"@es .
+
+sri:mes a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:gMonth ;
+    rdfs:label "mes"@es .
+
+sri:ventaGravada a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "venta con tarifa gravada (USD)"@es .
+
+sri:ventaTarifa0 a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "venta con tarifa 0% (USD)"@es .
+
+sri:ventaTarifa5 a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "venta con tarifa 5% (USD)"@es .
+
+sri:ventaTarifaVariable a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "venta con tarifa variable (USD)"@es .
+
+sri:exportaciones a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "exportaciones (USD)"@es .
+
+sri:totalVentas a owl:DatatypeProperty ;
+    rdfs:domain sri:RegistroVentaMensual ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "total de ventas (USD)"@es ;
+    rdfs:comment "Atributo derivado: suma de las ventas por tarifa y las exportaciones."@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: PoblacionCensal (propias)
+# ---------------------------------------------------------------------
+sri:valorPoblacion a owl:DatatypeProperty ;
+    rdfs:domain sri:PoblacionCensal ;
+    rdfs:range xsd:integer ;
+    rdfs:label "valor de población"@es .
+
+sri:anioCenso a owl:DatatypeProperty ;
+    rdfs:domain sri:PoblacionCensal ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "año del censo"@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: ObservacionClimatica (propias)
+# ---------------------------------------------------------------------
+sri:anioClima a owl:DatatypeProperty ;
+    rdfs:domain sri:ObservacionClimatica ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "año de la observación"@es .
+
+sri:mesClima a owl:DatatypeProperty ;
+    rdfs:domain sri:ObservacionClimatica ;
+    rdfs:range xsd:gMonth ;
+    rdfs:label "mes de la observación"@es .
+
+sri:temperaturaPromedio a owl:DatatypeProperty ;
+    rdfs:domain sri:ObservacionClimatica ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "temperatura promedio mensual (°C)"@es .
+
+sri:precipitacionPromedio a owl:DatatypeProperty ;
+    rdfs:domain sri:ObservacionClimatica ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "precipitación promedio diaria del mes (mm)"@es .
+
+# ---------------------------------------------------------------------
+# PROPIEDADES DE DATOS: IndicadorMacro
+# ---------------------------------------------------------------------
+
+# MER: codigo_indicador. ESPECIALIZACIÓN de schema:identifier.
+sri:codigoIndicador a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:identifier ;
+    rdfs:domain sri:IndicadorMacro ;
+    rdfs:range xsd:string ;
+    rdfs:label "código del indicador"@es .
+
+# MER: nombre_indicador. ESPECIALIZACIÓN de schema:name.
+sri:nombreIndicador a owl:DatatypeProperty ;
+    rdfs:subPropertyOf schema:name ;
+    rdfs:domain sri:IndicadorMacro ;
+    rdfs:range xsd:string ;
+    rdfs:label "nombre del indicador"@es .
+
+sri:anioIndicador a owl:DatatypeProperty ;
+    rdfs:domain sri:IndicadorMacro ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "año del indicador"@es .
+
+sri:valorIndicador a owl:DatatypeProperty ;
+    rdfs:domain sri:IndicadorMacro ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "valor del indicador"@es .
+
+sri:unidadIndicador a owl:DatatypeProperty ;
+    rdfs:domain sri:IndicadorMacro ;
+    rdfs:range xsd:string ;
+    rdfs:label "unidad del indicador"@es .
+
+sri:esProyeccion a owl:DatatypeProperty ;
+    rdfs:domain sri:IndicadorMacro ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "es proyección"@es .

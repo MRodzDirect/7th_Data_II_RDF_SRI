@@ -1,0 +1,4160 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix sri:  <http://example.org/ec/sri-territorial/> .
+
+# INSTANCIAS: clima mensual de la capital de cada provincia (Open-Meteo)
+# Generado por scripts/transformar_a_rdf.py con las clases y propiedades de rdf/esquema_rdf.ttl.
+
+sri:Provincia_AZUAY
+    sri:nombreCapital "Cuenca" ;
+    sri:latitudCapital -2.90 ;
+    sri:longitudCapital -79.00 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_AZUAY_2025_12 .
+
+sri:ObservacionClimatica_AZUAY_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.93 ;
+    sri:precipitacionPromedio 5.85 .
+
+sri:ObservacionClimatica_AZUAY_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.77 ;
+    sri:precipitacionPromedio 6.81 .
+
+sri:ObservacionClimatica_AZUAY_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.05 ;
+    sri:precipitacionPromedio 4.31 .
+
+sri:ObservacionClimatica_AZUAY_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.09 ;
+    sri:precipitacionPromedio 6.75 .
+
+sri:ObservacionClimatica_AZUAY_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.09 ;
+    sri:precipitacionPromedio 6.79 .
+
+sri:ObservacionClimatica_AZUAY_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.54 ;
+    sri:precipitacionPromedio 5.17 .
+
+sri:ObservacionClimatica_AZUAY_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.32 ;
+    sri:precipitacionPromedio 4.19 .
+
+sri:ObservacionClimatica_AZUAY_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.22 ;
+    sri:precipitacionPromedio 3.94 .
+
+sri:ObservacionClimatica_AZUAY_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.54 ;
+    sri:precipitacionPromedio 3.45 .
+
+sri:ObservacionClimatica_AZUAY_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.99 ;
+    sri:precipitacionPromedio 6.30 .
+
+sri:ObservacionClimatica_AZUAY_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.02 ;
+    sri:precipitacionPromedio 4.04 .
+
+sri:ObservacionClimatica_AZUAY_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.54 ;
+    sri:precipitacionPromedio 6.15 .
+
+sri:ObservacionClimatica_AZUAY_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.68 ;
+    sri:precipitacionPromedio 5.61 .
+
+sri:ObservacionClimatica_AZUAY_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.53 ;
+    sri:precipitacionPromedio 10.95 .
+
+sri:ObservacionClimatica_AZUAY_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.40 ;
+    sri:precipitacionPromedio 7.77 .
+
+sri:ObservacionClimatica_AZUAY_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.70 ;
+    sri:precipitacionPromedio 9.06 .
+
+sri:ObservacionClimatica_AZUAY_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.73 ;
+    sri:precipitacionPromedio 6.85 .
+
+sri:ObservacionClimatica_AZUAY_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.84 ;
+    sri:precipitacionPromedio 5.98 .
+
+sri:ObservacionClimatica_AZUAY_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.30 ;
+    sri:precipitacionPromedio 4.01 .
+
+sri:ObservacionClimatica_AZUAY_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.33 ;
+    sri:precipitacionPromedio 2.87 .
+
+sri:ObservacionClimatica_AZUAY_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.77 ;
+    sri:precipitacionPromedio 5.01 .
+
+sri:ObservacionClimatica_AZUAY_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.11 ;
+    sri:precipitacionPromedio 6.75 .
+
+sri:ObservacionClimatica_AZUAY_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.07 ;
+    sri:precipitacionPromedio 7.96 .
+
+sri:ObservacionClimatica_AZUAY_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.56 ;
+    sri:precipitacionPromedio 2.51 .
+
+sri:Provincia_BOLIVAR
+    sri:nombreCapital "Guaranda" ;
+    sri:latitudCapital -1.59 ;
+    sri:longitudCapital -79.00 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_BOLIVAR_2025_12 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.92 ;
+    sri:precipitacionPromedio 16.21 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.84 ;
+    sri:precipitacionPromedio 14.78 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.54 ;
+    sri:precipitacionPromedio 12.24 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.49 ;
+    sri:precipitacionPromedio 17.48 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.00 ;
+    sri:precipitacionPromedio 10.19 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.16 ;
+    sri:precipitacionPromedio 5.23 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.70 ;
+    sri:precipitacionPromedio 7.29 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.48 ;
+    sri:precipitacionPromedio 8.40 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.72 ;
+    sri:precipitacionPromedio 11.48 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.81 ;
+    sri:precipitacionPromedio 11.52 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.85 ;
+    sri:precipitacionPromedio 8.69 .
+
+sri:ObservacionClimatica_BOLIVAR_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.82 ;
+    sri:precipitacionPromedio 10.51 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.42 ;
+    sri:precipitacionPromedio 16.81 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.99 ;
+    sri:precipitacionPromedio 22.84 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.73 ;
+    sri:precipitacionPromedio 17.58 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.61 ;
+    sri:precipitacionPromedio 18.06 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.77 ;
+    sri:precipitacionPromedio 11.66 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.73 ;
+    sri:precipitacionPromedio 11.86 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.76 ;
+    sri:precipitacionPromedio 6.78 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.43 ;
+    sri:precipitacionPromedio 8.92 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.07 ;
+    sri:precipitacionPromedio 9.05 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.49 ;
+    sri:precipitacionPromedio 11.78 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.64 ;
+    sri:precipitacionPromedio 13.20 .
+
+sri:ObservacionClimatica_BOLIVAR_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.35 ;
+    sri:precipitacionPromedio 4.85 .
+
+sri:Provincia_CANAR
+    sri:nombreCapital "Azogues" ;
+    sri:latitudCapital -2.74 ;
+    sri:longitudCapital -78.85 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_CANAR_2025_12 .
+
+sri:ObservacionClimatica_CANAR_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.71 ;
+    sri:precipitacionPromedio 4.45 .
+
+sri:ObservacionClimatica_CANAR_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.35 ;
+    sri:precipitacionPromedio 3.87 .
+
+sri:ObservacionClimatica_CANAR_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.92 ;
+    sri:precipitacionPromedio 4.52 .
+
+sri:ObservacionClimatica_CANAR_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.75 ;
+    sri:precipitacionPromedio 4.68 .
+
+sri:ObservacionClimatica_CANAR_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.75 ;
+    sri:precipitacionPromedio 5.48 .
+
+sri:ObservacionClimatica_CANAR_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.37 ;
+    sri:precipitacionPromedio 4.14 .
+
+sri:ObservacionClimatica_CANAR_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.62 ;
+    sri:precipitacionPromedio 3.24 .
+
+sri:ObservacionClimatica_CANAR_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.78 ;
+    sri:precipitacionPromedio 2.02 .
+
+sri:ObservacionClimatica_CANAR_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.18 ;
+    sri:precipitacionPromedio 2.55 .
+
+sri:ObservacionClimatica_CANAR_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.07 ;
+    sri:precipitacionPromedio 6.71 .
+
+sri:ObservacionClimatica_CANAR_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.77 ;
+    sri:precipitacionPromedio 6.22 .
+
+sri:ObservacionClimatica_CANAR_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.46 ;
+    sri:precipitacionPromedio 7.04 .
+
+sri:ObservacionClimatica_CANAR_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.88 ;
+    sri:precipitacionPromedio 5.96 .
+
+sri:ObservacionClimatica_CANAR_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.97 ;
+    sri:precipitacionPromedio 9.20 .
+
+sri:ObservacionClimatica_CANAR_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.76 ;
+    sri:precipitacionPromedio 8.65 .
+
+sri:ObservacionClimatica_CANAR_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.90 ;
+    sri:precipitacionPromedio 11.81 .
+
+sri:ObservacionClimatica_CANAR_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.05 ;
+    sri:precipitacionPromedio 6.77 .
+
+sri:ObservacionClimatica_CANAR_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.22 ;
+    sri:precipitacionPromedio 5.38 .
+
+sri:ObservacionClimatica_CANAR_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.49 ;
+    sri:precipitacionPromedio 4.83 .
+
+sri:ObservacionClimatica_CANAR_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.82 ;
+    sri:precipitacionPromedio 2.53 .
+
+sri:ObservacionClimatica_CANAR_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.26 ;
+    sri:precipitacionPromedio 5.71 .
+
+sri:ObservacionClimatica_CANAR_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.52 ;
+    sri:precipitacionPromedio 6.36 .
+
+sri:ObservacionClimatica_CANAR_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.21 ;
+    sri:precipitacionPromedio 7.61 .
+
+sri:ObservacionClimatica_CANAR_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.85 ;
+    sri:precipitacionPromedio 1.92 .
+
+sri:Provincia_CARCHI
+    sri:nombreCapital "Tulcán" ;
+    sri:latitudCapital 0.81 ;
+    sri:longitudCapital -77.72 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_CARCHI_2025_12 .
+
+sri:ObservacionClimatica_CARCHI_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 9.90 ;
+    sri:precipitacionPromedio 4.16 .
+
+sri:ObservacionClimatica_CARCHI_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.10 ;
+    sri:precipitacionPromedio 5.59 .
+
+sri:ObservacionClimatica_CARCHI_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.84 ;
+    sri:precipitacionPromedio 8.70 .
+
+sri:ObservacionClimatica_CARCHI_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.17 ;
+    sri:precipitacionPromedio 5.58 .
+
+sri:ObservacionClimatica_CARCHI_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.63 ;
+    sri:precipitacionPromedio 6.04 .
+
+sri:ObservacionClimatica_CARCHI_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 9.51 ;
+    sri:precipitacionPromedio 3.71 .
+
+sri:ObservacionClimatica_CARCHI_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 9.85 ;
+    sri:precipitacionPromedio 3.75 .
+
+sri:ObservacionClimatica_CARCHI_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 9.48 ;
+    sri:precipitacionPromedio 2.57 .
+
+sri:ObservacionClimatica_CARCHI_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 9.25 ;
+    sri:precipitacionPromedio 2.16 .
+
+sri:ObservacionClimatica_CARCHI_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.42 ;
+    sri:precipitacionPromedio 4.83 .
+
+sri:ObservacionClimatica_CARCHI_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.93 ;
+    sri:precipitacionPromedio 8.78 .
+
+sri:ObservacionClimatica_CARCHI_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.15 ;
+    sri:precipitacionPromedio 4.21 .
+
+sri:ObservacionClimatica_CARCHI_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.57 ;
+    sri:precipitacionPromedio 3.73 .
+
+sri:ObservacionClimatica_CARCHI_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.62 ;
+    sri:precipitacionPromedio 7.75 .
+
+sri:ObservacionClimatica_CARCHI_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.82 ;
+    sri:precipitacionPromedio 10.16 .
+
+sri:ObservacionClimatica_CARCHI_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.30 ;
+    sri:precipitacionPromedio 6.31 .
+
+sri:ObservacionClimatica_CARCHI_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.93 ;
+    sri:precipitacionPromedio 4.24 .
+
+sri:ObservacionClimatica_CARCHI_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.74 ;
+    sri:precipitacionPromedio 4.57 .
+
+sri:ObservacionClimatica_CARCHI_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.07 ;
+    sri:precipitacionPromedio 4.19 .
+
+sri:ObservacionClimatica_CARCHI_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.23 ;
+    sri:precipitacionPromedio 2.20 .
+
+sri:ObservacionClimatica_CARCHI_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 10.31 ;
+    sri:precipitacionPromedio 3.29 .
+
+sri:ObservacionClimatica_CARCHI_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.18 ;
+    sri:precipitacionPromedio 6.03 .
+
+sri:ObservacionClimatica_CARCHI_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.44 ;
+    sri:precipitacionPromedio 5.39 .
+
+sri:ObservacionClimatica_CARCHI_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.00 ;
+    sri:precipitacionPromedio 1.78 .
+
+sri:Provincia_CHIMBORAZO
+    sri:nombreCapital "Riobamba" ;
+    sri:latitudCapital -1.67 ;
+    sri:longitudCapital -78.65 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_CHIMBORAZO_2025_12 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.88 ;
+    sri:precipitacionPromedio 1.42 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.81 ;
+    sri:precipitacionPromedio 2.06 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.84 ;
+    sri:precipitacionPromedio 2.63 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.02 ;
+    sri:precipitacionPromedio 2.85 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.65 ;
+    sri:precipitacionPromedio 4.17 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.83 ;
+    sri:precipitacionPromedio 2.78 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.77 ;
+    sri:precipitacionPromedio 2.09 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.26 ;
+    sri:precipitacionPromedio 1.13 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.38 ;
+    sri:precipitacionPromedio 1.38 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.10 ;
+    sri:precipitacionPromedio 3.48 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.86 ;
+    sri:precipitacionPromedio 4.11 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.31 ;
+    sri:precipitacionPromedio 2.08 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.22 ;
+    sri:precipitacionPromedio 2.10 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.05 ;
+    sri:precipitacionPromedio 5.68 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.48 ;
+    sri:precipitacionPromedio 7.21 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.58 ;
+    sri:precipitacionPromedio 5.59 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.77 ;
+    sri:precipitacionPromedio 8.03 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.48 ;
+    sri:precipitacionPromedio 3.62 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.71 ;
+    sri:precipitacionPromedio 4.35 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.53 ;
+    sri:precipitacionPromedio 1.57 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.36 ;
+    sri:precipitacionPromedio 3.09 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.23 ;
+    sri:precipitacionPromedio 4.68 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.47 ;
+    sri:precipitacionPromedio 2.62 .
+
+sri:ObservacionClimatica_CHIMBORAZO_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.53 ;
+    sri:precipitacionPromedio 0.33 .
+
+sri:Provincia_COTOPAXI
+    sri:nombreCapital "Latacunga" ;
+    sri:latitudCapital -0.93 ;
+    sri:longitudCapital -78.62 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_COTOPAXI_2025_12 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.92 ;
+    sri:precipitacionPromedio 4.87 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.79 ;
+    sri:precipitacionPromedio 4.93 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.83 ;
+    sri:precipitacionPromedio 4.15 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.98 ;
+    sri:precipitacionPromedio 6.30 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.13 ;
+    sri:precipitacionPromedio 6.14 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.99 ;
+    sri:precipitacionPromedio 5.36 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.26 ;
+    sri:precipitacionPromedio 5.21 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.46 ;
+    sri:precipitacionPromedio 3.35 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.54 ;
+    sri:precipitacionPromedio 3.82 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.99 ;
+    sri:precipitacionPromedio 6.18 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.08 ;
+    sri:precipitacionPromedio 8.38 .
+
+sri:ObservacionClimatica_COTOPAXI_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.61 ;
+    sri:precipitacionPromedio 10.49 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.70 ;
+    sri:precipitacionPromedio 7.42 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.70 ;
+    sri:precipitacionPromedio 15.18 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.39 ;
+    sri:precipitacionPromedio 11.09 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.46 ;
+    sri:precipitacionPromedio 10.96 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.23 ;
+    sri:precipitacionPromedio 7.29 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.06 ;
+    sri:precipitacionPromedio 5.13 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.65 ;
+    sri:precipitacionPromedio 5.44 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.86 ;
+    sri:precipitacionPromedio 3.65 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.31 ;
+    sri:precipitacionPromedio 4.57 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.15 ;
+    sri:precipitacionPromedio 7.08 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.44 ;
+    sri:precipitacionPromedio 11.07 .
+
+sri:ObservacionClimatica_COTOPAXI_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.10 ;
+    sri:precipitacionPromedio 2.80 .
+
+sri:Provincia_EL_ORO
+    sri:nombreCapital "Machala" ;
+    sri:latitudCapital -3.26 ;
+    sri:longitudCapital -79.96 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_EL_ORO_2025_12 .
+
+sri:ObservacionClimatica_EL_ORO_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.95 ;
+    sri:precipitacionPromedio 4.07 .
+
+sri:ObservacionClimatica_EL_ORO_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.71 ;
+    sri:precipitacionPromedio 3.24 .
+
+sri:ObservacionClimatica_EL_ORO_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.57 ;
+    sri:precipitacionPromedio 6.64 .
+
+sri:ObservacionClimatica_EL_ORO_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.58 ;
+    sri:precipitacionPromedio 2.81 .
+
+sri:ObservacionClimatica_EL_ORO_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.10 ;
+    sri:precipitacionPromedio 2.17 .
+
+sri:ObservacionClimatica_EL_ORO_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.33 ;
+    sri:precipitacionPromedio 1.51 .
+
+sri:ObservacionClimatica_EL_ORO_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.56 ;
+    sri:precipitacionPromedio 1.06 .
+
+sri:ObservacionClimatica_EL_ORO_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.40 ;
+    sri:precipitacionPromedio 1.05 .
+
+sri:ObservacionClimatica_EL_ORO_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.62 ;
+    sri:precipitacionPromedio 1.45 .
+
+sri:ObservacionClimatica_EL_ORO_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.29 ;
+    sri:precipitacionPromedio 0.97 .
+
+sri:ObservacionClimatica_EL_ORO_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.05 ;
+    sri:precipitacionPromedio 0.55 .
+
+sri:ObservacionClimatica_EL_ORO_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.20 ;
+    sri:precipitacionPromedio 1.01 .
+
+sri:ObservacionClimatica_EL_ORO_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.03 ;
+    sri:precipitacionPromedio 2.37 .
+
+sri:ObservacionClimatica_EL_ORO_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.00 ;
+    sri:precipitacionPromedio 12.46 .
+
+sri:ObservacionClimatica_EL_ORO_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.37 ;
+    sri:precipitacionPromedio 9.10 .
+
+sri:ObservacionClimatica_EL_ORO_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.19 ;
+    sri:precipitacionPromedio 11.99 .
+
+sri:ObservacionClimatica_EL_ORO_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.42 ;
+    sri:precipitacionPromedio 1.27 .
+
+sri:ObservacionClimatica_EL_ORO_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.18 ;
+    sri:precipitacionPromedio 0.74 .
+
+sri:ObservacionClimatica_EL_ORO_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.75 ;
+    sri:precipitacionPromedio 0.47 .
+
+sri:ObservacionClimatica_EL_ORO_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.56 ;
+    sri:precipitacionPromedio 0.12 .
+
+sri:ObservacionClimatica_EL_ORO_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.76 ;
+    sri:precipitacionPromedio 0.17 .
+
+sri:ObservacionClimatica_EL_ORO_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.79 ;
+    sri:precipitacionPromedio 0.78 .
+
+sri:ObservacionClimatica_EL_ORO_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.34 ;
+    sri:precipitacionPromedio 1.55 .
+
+sri:ObservacionClimatica_EL_ORO_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.86 ;
+    sri:precipitacionPromedio 0.29 .
+
+sri:Provincia_ESMERALDAS
+    sri:nombreCapital "Esmeraldas" ;
+    sri:latitudCapital 0.96 ;
+    sri:longitudCapital -79.65 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_ESMERALDAS_2025_12 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.57 ;
+    sri:precipitacionPromedio 9.44 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.94 ;
+    sri:precipitacionPromedio 12.89 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.81 ;
+    sri:precipitacionPromedio 10.54 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.07 ;
+    sri:precipitacionPromedio 8.32 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.90 ;
+    sri:precipitacionPromedio 5.12 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.59 ;
+    sri:precipitacionPromedio 5.63 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.75 ;
+    sri:precipitacionPromedio 1.45 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.58 ;
+    sri:precipitacionPromedio 0.88 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.54 ;
+    sri:precipitacionPromedio 3.74 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.21 ;
+    sri:precipitacionPromedio 2.22 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.15 ;
+    sri:precipitacionPromedio 1.94 .
+
+sri:ObservacionClimatica_ESMERALDAS_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.22 ;
+    sri:precipitacionPromedio 3.24 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.31 ;
+    sri:precipitacionPromedio 8.97 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.05 ;
+    sri:precipitacionPromedio 14.56 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.56 ;
+    sri:precipitacionPromedio 10.71 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.65 ;
+    sri:precipitacionPromedio 6.70 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.48 ;
+    sri:precipitacionPromedio 8.84 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.30 ;
+    sri:precipitacionPromedio 4.63 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.13 ;
+    sri:precipitacionPromedio 4.73 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.76 ;
+    sri:precipitacionPromedio 2.35 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.08 ;
+    sri:precipitacionPromedio 2.64 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.91 ;
+    sri:precipitacionPromedio 4.05 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.90 ;
+    sri:precipitacionPromedio 4.78 .
+
+sri:ObservacionClimatica_ESMERALDAS_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.77 ;
+    sri:precipitacionPromedio 1.40 .
+
+sri:Provincia_GALAPAGOS
+    sri:nombreCapital "Puerto Baquerizo Moreno" ;
+    sri:latitudCapital -0.90 ;
+    sri:longitudCapital -89.61 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_GALAPAGOS_2025_12 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.80 ;
+    sri:precipitacionPromedio 1.37 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.75 ;
+    sri:precipitacionPromedio 6.26 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.04 ;
+    sri:precipitacionPromedio 10.75 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.77 ;
+    sri:precipitacionPromedio 4.97 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.66 ;
+    sri:precipitacionPromedio 0.37 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.70 ;
+    sri:precipitacionPromedio 0.43 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.14 ;
+    sri:precipitacionPromedio 0.63 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.13 ;
+    sri:precipitacionPromedio 0.59 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.88 ;
+    sri:precipitacionPromedio 0.43 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.89 ;
+    sri:precipitacionPromedio 0.67 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.61 ;
+    sri:precipitacionPromedio 0.41 .
+
+sri:ObservacionClimatica_GALAPAGOS_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.18 ;
+    sri:precipitacionPromedio 0.50 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.45 ;
+    sri:precipitacionPromedio 2.37 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.47 ;
+    sri:precipitacionPromedio 2.39 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.85 ;
+    sri:precipitacionPromedio 8.41 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.63 ;
+    sri:precipitacionPromedio 5.08 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.67 ;
+    sri:precipitacionPromedio 1.16 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.73 ;
+    sri:precipitacionPromedio 0.78 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.50 ;
+    sri:precipitacionPromedio 0.60 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.38 ;
+    sri:precipitacionPromedio 0.49 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.70 ;
+    sri:precipitacionPromedio 0.27 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.50 ;
+    sri:precipitacionPromedio 0.43 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.85 ;
+    sri:precipitacionPromedio 0.41 .
+
+sri:ObservacionClimatica_GALAPAGOS_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.44 ;
+    sri:precipitacionPromedio 0.43 .
+
+sri:Provincia_GUAYAS
+    sri:nombreCapital "Guayaquil" ;
+    sri:latitudCapital -2.19 ;
+    sri:longitudCapital -79.89 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_GUAYAS_2025_12 .
+
+sri:ObservacionClimatica_GUAYAS_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.88 ;
+    sri:precipitacionPromedio 4.87 .
+
+sri:ObservacionClimatica_GUAYAS_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.31 ;
+    sri:precipitacionPromedio 6.03 .
+
+sri:ObservacionClimatica_GUAYAS_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.25 ;
+    sri:precipitacionPromedio 15.36 .
+
+sri:ObservacionClimatica_GUAYAS_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.37 ;
+    sri:precipitacionPromedio 2.80 .
+
+sri:ObservacionClimatica_GUAYAS_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.10 ;
+    sri:precipitacionPromedio 0.17 .
+
+sri:ObservacionClimatica_GUAYAS_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.92 ;
+    sri:precipitacionPromedio 0.13 .
+
+sri:ObservacionClimatica_GUAYAS_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.31 ;
+    sri:precipitacionPromedio 0.03 .
+
+sri:ObservacionClimatica_GUAYAS_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.23 ;
+    sri:precipitacionPromedio 0.07 .
+
+sri:ObservacionClimatica_GUAYAS_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.35 ;
+    sri:precipitacionPromedio 0.12 .
+
+sri:ObservacionClimatica_GUAYAS_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.05 ;
+    sri:precipitacionPromedio 0.25 .
+
+sri:ObservacionClimatica_GUAYAS_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.50 ;
+    sri:precipitacionPromedio 0.07 .
+
+sri:ObservacionClimatica_GUAYAS_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.61 ;
+    sri:precipitacionPromedio 0.17 .
+
+sri:ObservacionClimatica_GUAYAS_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.41 ;
+    sri:precipitacionPromedio 1.65 .
+
+sri:ObservacionClimatica_GUAYAS_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.16 ;
+    sri:precipitacionPromedio 21.48 .
+
+sri:ObservacionClimatica_GUAYAS_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.34 ;
+    sri:precipitacionPromedio 20.38 .
+
+sri:ObservacionClimatica_GUAYAS_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.62 ;
+    sri:precipitacionPromedio 8.46 .
+
+sri:ObservacionClimatica_GUAYAS_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.72 ;
+    sri:precipitacionPromedio 1.60 .
+
+sri:ObservacionClimatica_GUAYAS_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.00 ;
+    sri:precipitacionPromedio 0.54 .
+
+sri:ObservacionClimatica_GUAYAS_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.32 ;
+    sri:precipitacionPromedio 0.13 .
+
+sri:ObservacionClimatica_GUAYAS_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.36 ;
+    sri:precipitacionPromedio 0.02 .
+
+sri:ObservacionClimatica_GUAYAS_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.84 ;
+    sri:precipitacionPromedio 0.03 .
+
+sri:ObservacionClimatica_GUAYAS_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.87 ;
+    sri:precipitacionPromedio 0.87 .
+
+sri:ObservacionClimatica_GUAYAS_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.42 ;
+    sri:precipitacionPromedio 1.19 .
+
+sri:ObservacionClimatica_GUAYAS_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.45 ;
+    sri:precipitacionPromedio 0.03 .
+
+sri:Provincia_IMBABURA
+    sri:nombreCapital "Ibarra" ;
+    sri:latitudCapital 0.35 ;
+    sri:longitudCapital -78.12 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_IMBABURA_2025_12 .
+
+sri:ObservacionClimatica_IMBABURA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.87 ;
+    sri:precipitacionPromedio 2.47 .
+
+sri:ObservacionClimatica_IMBABURA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.95 ;
+    sri:precipitacionPromedio 3.87 .
+
+sri:ObservacionClimatica_IMBABURA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.73 ;
+    sri:precipitacionPromedio 5.23 .
+
+sri:ObservacionClimatica_IMBABURA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.43 ;
+    sri:precipitacionPromedio 3.35 .
+
+sri:ObservacionClimatica_IMBABURA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.35 ;
+    sri:precipitacionPromedio 3.85 .
+
+sri:ObservacionClimatica_IMBABURA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.56 ;
+    sri:precipitacionPromedio 2.57 .
+
+sri:ObservacionClimatica_IMBABURA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.87 ;
+    sri:precipitacionPromedio 0.84 .
+
+sri:ObservacionClimatica_IMBABURA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.06 ;
+    sri:precipitacionPromedio 0.65 .
+
+sri:ObservacionClimatica_IMBABURA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.46 ;
+    sri:precipitacionPromedio 0.94 .
+
+sri:ObservacionClimatica_IMBABURA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.58 ;
+    sri:precipitacionPromedio 3.62 .
+
+sri:ObservacionClimatica_IMBABURA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.72 ;
+    sri:precipitacionPromedio 7.29 .
+
+sri:ObservacionClimatica_IMBABURA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.84 ;
+    sri:precipitacionPromedio 5.46 .
+
+sri:ObservacionClimatica_IMBABURA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.89 ;
+    sri:precipitacionPromedio 2.87 .
+
+sri:ObservacionClimatica_IMBABURA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.68 ;
+    sri:precipitacionPromedio 6.69 .
+
+sri:ObservacionClimatica_IMBABURA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.70 ;
+    sri:precipitacionPromedio 6.14 .
+
+sri:ObservacionClimatica_IMBABURA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.57 ;
+    sri:precipitacionPromedio 8.72 .
+
+sri:ObservacionClimatica_IMBABURA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.64 ;
+    sri:precipitacionPromedio 5.30 .
+
+sri:ObservacionClimatica_IMBABURA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.84 ;
+    sri:precipitacionPromedio 1.61 .
+
+sri:ObservacionClimatica_IMBABURA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.66 ;
+    sri:precipitacionPromedio 2.02 .
+
+sri:ObservacionClimatica_IMBABURA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 18.36 ;
+    sri:precipitacionPromedio 1.39 .
+
+sri:ObservacionClimatica_IMBABURA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 18.74 ;
+    sri:precipitacionPromedio 1.61 .
+
+sri:ObservacionClimatica_IMBABURA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.64 ;
+    sri:precipitacionPromedio 6.17 .
+
+sri:ObservacionClimatica_IMBABURA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.00 ;
+    sri:precipitacionPromedio 5.69 .
+
+sri:ObservacionClimatica_IMBABURA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.39 ;
+    sri:precipitacionPromedio 1.79 .
+
+sri:Provincia_LOJA
+    sri:nombreCapital "Loja" ;
+    sri:latitudCapital -3.99 ;
+    sri:longitudCapital -79.20 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_LOJA_2025_12 .
+
+sri:ObservacionClimatica_LOJA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.98 ;
+    sri:precipitacionPromedio 4.96 .
+
+sri:ObservacionClimatica_LOJA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.40 ;
+    sri:precipitacionPromedio 4.16 .
+
+sri:ObservacionClimatica_LOJA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.10 ;
+    sri:precipitacionPromedio 8.11 .
+
+sri:ObservacionClimatica_LOJA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.30 ;
+    sri:precipitacionPromedio 3.10 .
+
+sri:ObservacionClimatica_LOJA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.95 ;
+    sri:precipitacionPromedio 2.43 .
+
+sri:ObservacionClimatica_LOJA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.85 ;
+    sri:precipitacionPromedio 1.63 .
+
+sri:ObservacionClimatica_LOJA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.93 ;
+    sri:precipitacionPromedio 2.53 .
+
+sri:ObservacionClimatica_LOJA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.38 ;
+    sri:precipitacionPromedio 1.41 .
+
+sri:ObservacionClimatica_LOJA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.98 ;
+    sri:precipitacionPromedio 1.20 .
+
+sri:ObservacionClimatica_LOJA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.02 ;
+    sri:precipitacionPromedio 5.07 .
+
+sri:ObservacionClimatica_LOJA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.24 ;
+    sri:precipitacionPromedio 7.23 .
+
+sri:ObservacionClimatica_LOJA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.55 ;
+    sri:precipitacionPromedio 3.66 .
+
+sri:ObservacionClimatica_LOJA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.54 ;
+    sri:precipitacionPromedio 4.94 .
+
+sri:ObservacionClimatica_LOJA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.92 ;
+    sri:precipitacionPromedio 7.26 .
+
+sri:ObservacionClimatica_LOJA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.95 ;
+    sri:precipitacionPromedio 6.92 .
+
+sri:ObservacionClimatica_LOJA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.13 ;
+    sri:precipitacionPromedio 5.89 .
+
+sri:ObservacionClimatica_LOJA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.37 ;
+    sri:precipitacionPromedio 4.49 .
+
+sri:ObservacionClimatica_LOJA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.12 ;
+    sri:precipitacionPromedio 2.65 .
+
+sri:ObservacionClimatica_LOJA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.90 ;
+    sri:precipitacionPromedio 5.09 .
+
+sri:ObservacionClimatica_LOJA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.65 ;
+    sri:precipitacionPromedio 2.17 .
+
+sri:ObservacionClimatica_LOJA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.02 ;
+    sri:precipitacionPromedio 2.20 .
+
+sri:ObservacionClimatica_LOJA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.64 ;
+    sri:precipitacionPromedio 4.40 .
+
+sri:ObservacionClimatica_LOJA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 17.44 ;
+    sri:precipitacionPromedio 6.91 .
+
+sri:ObservacionClimatica_LOJA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 16.60 ;
+    sri:precipitacionPromedio 2.14 .
+
+sri:Provincia_LOS_RIOS
+    sri:nombreCapital "Babahoyo" ;
+    sri:latitudCapital -1.80 ;
+    sri:longitudCapital -79.53 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_LOS_RIOS_2025_12 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.56 ;
+    sri:precipitacionPromedio 14.25 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.03 ;
+    sri:precipitacionPromedio 13.47 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.04 ;
+    sri:precipitacionPromedio 17.34 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.06 ;
+    sri:precipitacionPromedio 13.05 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.14 ;
+    sri:precipitacionPromedio 1.36 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.08 ;
+    sri:precipitacionPromedio 0.68 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.86 ;
+    sri:precipitacionPromedio 0.38 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.07 ;
+    sri:precipitacionPromedio 0.27 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.02 ;
+    sri:precipitacionPromedio 1.02 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.50 ;
+    sri:precipitacionPromedio 1.48 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.86 ;
+    sri:precipitacionPromedio 0.31 .
+
+sri:ObservacionClimatica_LOS_RIOS_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.78 ;
+    sri:precipitacionPromedio 1.03 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.65 ;
+    sri:precipitacionPromedio 9.13 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.52 ;
+    sri:precipitacionPromedio 33.80 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.76 ;
+    sri:precipitacionPromedio 26.22 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.24 ;
+    sri:precipitacionPromedio 24.86 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.38 ;
+    sri:precipitacionPromedio 8.99 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.68 ;
+    sri:precipitacionPromedio 2.37 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.28 ;
+    sri:precipitacionPromedio 2.05 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.45 ;
+    sri:precipitacionPromedio 0.71 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.07 ;
+    sri:precipitacionPromedio 0.52 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.66 ;
+    sri:precipitacionPromedio 1.90 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.27 ;
+    sri:precipitacionPromedio 2.86 .
+
+sri:ObservacionClimatica_LOS_RIOS_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 27.05 ;
+    sri:precipitacionPromedio 0.99 .
+
+sri:Provincia_MANABI
+    sri:nombreCapital "Portoviejo" ;
+    sri:latitudCapital -1.05 ;
+    sri:longitudCapital -80.45 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_MANABI_2025_12 .
+
+sri:ObservacionClimatica_MANABI_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.73 ;
+    sri:precipitacionPromedio 8.45 .
+
+sri:ObservacionClimatica_MANABI_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.12 ;
+    sri:precipitacionPromedio 4.75 .
+
+sri:ObservacionClimatica_MANABI_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.84 ;
+    sri:precipitacionPromedio 6.46 .
+
+sri:ObservacionClimatica_MANABI_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.06 ;
+    sri:precipitacionPromedio 6.00 .
+
+sri:ObservacionClimatica_MANABI_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.05 ;
+    sri:precipitacionPromedio 2.64 .
+
+sri:ObservacionClimatica_MANABI_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.00 ;
+    sri:precipitacionPromedio 0.76 .
+
+sri:ObservacionClimatica_MANABI_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.90 ;
+    sri:precipitacionPromedio 0.25 .
+
+sri:ObservacionClimatica_MANABI_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.67 ;
+    sri:precipitacionPromedio 0.31 .
+
+sri:ObservacionClimatica_MANABI_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.99 ;
+    sri:precipitacionPromedio 0.67 .
+
+sri:ObservacionClimatica_MANABI_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.83 ;
+    sri:precipitacionPromedio 0.30 .
+
+sri:ObservacionClimatica_MANABI_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.26 ;
+    sri:precipitacionPromedio 0.53 .
+
+sri:ObservacionClimatica_MANABI_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.75 ;
+    sri:precipitacionPromedio 2.93 .
+
+sri:ObservacionClimatica_MANABI_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.64 ;
+    sri:precipitacionPromedio 6.70 .
+
+sri:ObservacionClimatica_MANABI_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.02 ;
+    sri:precipitacionPromedio 18.37 .
+
+sri:ObservacionClimatica_MANABI_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.50 ;
+    sri:precipitacionPromedio 16.95 .
+
+sri:ObservacionClimatica_MANABI_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.60 ;
+    sri:precipitacionPromedio 8.85 .
+
+sri:ObservacionClimatica_MANABI_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.36 ;
+    sri:precipitacionPromedio 3.96 .
+
+sri:ObservacionClimatica_MANABI_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.46 ;
+    sri:precipitacionPromedio 2.00 .
+
+sri:ObservacionClimatica_MANABI_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.17 ;
+    sri:precipitacionPromedio 0.89 .
+
+sri:ObservacionClimatica_MANABI_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.11 ;
+    sri:precipitacionPromedio 0.69 .
+
+sri:ObservacionClimatica_MANABI_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.52 ;
+    sri:precipitacionPromedio 0.23 .
+
+sri:ObservacionClimatica_MANABI_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.54 ;
+    sri:precipitacionPromedio 0.77 .
+
+sri:ObservacionClimatica_MANABI_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.52 ;
+    sri:precipitacionPromedio 1.50 .
+
+sri:ObservacionClimatica_MANABI_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.50 ;
+    sri:precipitacionPromedio 0.26 .
+
+sri:Provincia_MORONA_SANTIAGO
+    sri:nombreCapital "Macas" ;
+    sri:latitudCapital -2.31 ;
+    sri:longitudCapital -78.12 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_MORONA_SANTIAGO_2025_12 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.81 ;
+    sri:precipitacionPromedio 4.37 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.62 ;
+    sri:precipitacionPromedio 3.16 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.08 ;
+    sri:precipitacionPromedio 6.65 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.02 ;
+    sri:precipitacionPromedio 5.18 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.73 ;
+    sri:precipitacionPromedio 10.91 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.32 ;
+    sri:precipitacionPromedio 5.59 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 19.49 ;
+    sri:precipitacionPromedio 4.96 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.69 ;
+    sri:precipitacionPromedio 2.43 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.10 ;
+    sri:precipitacionPromedio 1.65 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.06 ;
+    sri:precipitacionPromedio 3.70 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.67 ;
+    sri:precipitacionPromedio 4.87 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.66 ;
+    sri:precipitacionPromedio 4.08 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.30 ;
+    sri:precipitacionPromedio 2.82 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.56 ;
+    sri:precipitacionPromedio 5.70 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.72 ;
+    sri:precipitacionPromedio 6.48 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.65 ;
+    sri:precipitacionPromedio 6.25 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.71 ;
+    sri:precipitacionPromedio 7.55 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.14 ;
+    sri:precipitacionPromedio 6.33 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 19.25 ;
+    sri:precipitacionPromedio 5.25 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.07 ;
+    sri:precipitacionPromedio 2.92 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.32 ;
+    sri:precipitacionPromedio 3.09 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.09 ;
+    sri:precipitacionPromedio 4.96 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.36 ;
+    sri:precipitacionPromedio 4.05 .
+
+sri:ObservacionClimatica_MORONA_SANTIAGO_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.58 ;
+    sri:precipitacionPromedio 3.17 .
+
+sri:Provincia_NAPO
+    sri:nombreCapital "Tena" ;
+    sri:latitudCapital -0.99 ;
+    sri:longitudCapital -77.81 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_NAPO_2025_12 .
+
+sri:ObservacionClimatica_NAPO_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.72 ;
+    sri:precipitacionPromedio 10.18 .
+
+sri:ObservacionClimatica_NAPO_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.35 ;
+    sri:precipitacionPromedio 8.91 .
+
+sri:ObservacionClimatica_NAPO_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.86 ;
+    sri:precipitacionPromedio 11.23 .
+
+sri:ObservacionClimatica_NAPO_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.04 ;
+    sri:precipitacionPromedio 11.08 .
+
+sri:ObservacionClimatica_NAPO_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.37 ;
+    sri:precipitacionPromedio 15.47 .
+
+sri:ObservacionClimatica_NAPO_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.11 ;
+    sri:precipitacionPromedio 9.00 .
+
+sri:ObservacionClimatica_NAPO_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.51 ;
+    sri:precipitacionPromedio 7.43 .
+
+sri:ObservacionClimatica_NAPO_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.18 ;
+    sri:precipitacionPromedio 2.51 .
+
+sri:ObservacionClimatica_NAPO_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.46 ;
+    sri:precipitacionPromedio 3.02 .
+
+sri:ObservacionClimatica_NAPO_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.70 ;
+    sri:precipitacionPromedio 9.47 .
+
+sri:ObservacionClimatica_NAPO_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.12 ;
+    sri:precipitacionPromedio 14.19 .
+
+sri:ObservacionClimatica_NAPO_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.61 ;
+    sri:precipitacionPromedio 11.63 .
+
+sri:ObservacionClimatica_NAPO_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.56 ;
+    sri:precipitacionPromedio 8.22 .
+
+sri:ObservacionClimatica_NAPO_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.53 ;
+    sri:precipitacionPromedio 8.66 .
+
+sri:ObservacionClimatica_NAPO_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.76 ;
+    sri:precipitacionPromedio 10.95 .
+
+sri:ObservacionClimatica_NAPO_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.68 ;
+    sri:precipitacionPromedio 8.53 .
+
+sri:ObservacionClimatica_NAPO_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.64 ;
+    sri:precipitacionPromedio 7.98 .
+
+sri:ObservacionClimatica_NAPO_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.15 ;
+    sri:precipitacionPromedio 8.68 .
+
+sri:ObservacionClimatica_NAPO_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.35 ;
+    sri:precipitacionPromedio 8.94 .
+
+sri:ObservacionClimatica_NAPO_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.10 ;
+    sri:precipitacionPromedio 6.33 .
+
+sri:ObservacionClimatica_NAPO_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.70 ;
+    sri:precipitacionPromedio 5.81 .
+
+sri:ObservacionClimatica_NAPO_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.06 ;
+    sri:precipitacionPromedio 8.36 .
+
+sri:ObservacionClimatica_NAPO_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.95 ;
+    sri:precipitacionPromedio 10.01 .
+
+sri:ObservacionClimatica_NAPO_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.66 ;
+    sri:precipitacionPromedio 7.13 .
+
+sri:Provincia_ORELLANA
+    sri:nombreCapital "Francisco de Orellana" ;
+    sri:latitudCapital -0.46 ;
+    sri:longitudCapital -76.99 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_ORELLANA_2025_12 .
+
+sri:ObservacionClimatica_ORELLANA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.11 ;
+    sri:precipitacionPromedio 7.60 .
+
+sri:ObservacionClimatica_ORELLANA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.92 ;
+    sri:precipitacionPromedio 10.11 .
+
+sri:ObservacionClimatica_ORELLANA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.82 ;
+    sri:precipitacionPromedio 9.99 .
+
+sri:ObservacionClimatica_ORELLANA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.36 ;
+    sri:precipitacionPromedio 14.37 .
+
+sri:ObservacionClimatica_ORELLANA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.93 ;
+    sri:precipitacionPromedio 12.91 .
+
+sri:ObservacionClimatica_ORELLANA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.59 ;
+    sri:precipitacionPromedio 17.52 .
+
+sri:ObservacionClimatica_ORELLANA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.94 ;
+    sri:precipitacionPromedio 7.16 .
+
+sri:ObservacionClimatica_ORELLANA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.46 ;
+    sri:precipitacionPromedio 6.35 .
+
+sri:ObservacionClimatica_ORELLANA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.69 ;
+    sri:precipitacionPromedio 8.42 .
+
+sri:ObservacionClimatica_ORELLANA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.10 ;
+    sri:precipitacionPromedio 11.01 .
+
+sri:ObservacionClimatica_ORELLANA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.65 ;
+    sri:precipitacionPromedio 9.83 .
+
+sri:ObservacionClimatica_ORELLANA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.18 ;
+    sri:precipitacionPromedio 9.49 .
+
+sri:ObservacionClimatica_ORELLANA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.47 ;
+    sri:precipitacionPromedio 8.52 .
+
+sri:ObservacionClimatica_ORELLANA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.13 ;
+    sri:precipitacionPromedio 9.57 .
+
+sri:ObservacionClimatica_ORELLANA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.17 ;
+    sri:precipitacionPromedio 8.50 .
+
+sri:ObservacionClimatica_ORELLANA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.04 ;
+    sri:precipitacionPromedio 15.35 .
+
+sri:ObservacionClimatica_ORELLANA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.14 ;
+    sri:precipitacionPromedio 14.73 .
+
+sri:ObservacionClimatica_ORELLANA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.90 ;
+    sri:precipitacionPromedio 16.08 .
+
+sri:ObservacionClimatica_ORELLANA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.18 ;
+    sri:precipitacionPromedio 8.81 .
+
+sri:ObservacionClimatica_ORELLANA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.13 ;
+    sri:precipitacionPromedio 9.43 .
+
+sri:ObservacionClimatica_ORELLANA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.73 ;
+    sri:precipitacionPromedio 9.43 .
+
+sri:ObservacionClimatica_ORELLANA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.88 ;
+    sri:precipitacionPromedio 13.33 .
+
+sri:ObservacionClimatica_ORELLANA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.95 ;
+    sri:precipitacionPromedio 16.11 .
+
+sri:ObservacionClimatica_ORELLANA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.68 ;
+    sri:precipitacionPromedio 6.65 .
+
+sri:Provincia_PASTAZA
+    sri:nombreCapital "Puyo" ;
+    sri:latitudCapital -1.49 ;
+    sri:longitudCapital -78.00 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_PASTAZA_2025_12 .
+
+sri:ObservacionClimatica_PASTAZA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.58 ;
+    sri:precipitacionPromedio 7.73 .
+
+sri:ObservacionClimatica_PASTAZA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.31 ;
+    sri:precipitacionPromedio 7.47 .
+
+sri:ObservacionClimatica_PASTAZA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.76 ;
+    sri:precipitacionPromedio 11.11 .
+
+sri:ObservacionClimatica_PASTAZA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.98 ;
+    sri:precipitacionPromedio 8.92 .
+
+sri:ObservacionClimatica_PASTAZA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.58 ;
+    sri:precipitacionPromedio 14.40 .
+
+sri:ObservacionClimatica_PASTAZA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.00 ;
+    sri:precipitacionPromedio 11.23 .
+
+sri:ObservacionClimatica_PASTAZA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.46 ;
+    sri:precipitacionPromedio 10.57 .
+
+sri:ObservacionClimatica_PASTAZA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.44 ;
+    sri:precipitacionPromedio 6.04 .
+
+sri:ObservacionClimatica_PASTAZA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.82 ;
+    sri:precipitacionPromedio 3.78 .
+
+sri:ObservacionClimatica_PASTAZA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.22 ;
+    sri:precipitacionPromedio 7.69 .
+
+sri:ObservacionClimatica_PASTAZA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.06 ;
+    sri:precipitacionPromedio 11.56 .
+
+sri:ObservacionClimatica_PASTAZA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.28 ;
+    sri:precipitacionPromedio 9.54 .
+
+sri:ObservacionClimatica_PASTAZA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.10 ;
+    sri:precipitacionPromedio 6.82 .
+
+sri:ObservacionClimatica_PASTAZA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.02 ;
+    sri:precipitacionPromedio 9.08 .
+
+sri:ObservacionClimatica_PASTAZA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.29 ;
+    sri:precipitacionPromedio 12.37 .
+
+sri:ObservacionClimatica_PASTAZA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.04 ;
+    sri:precipitacionPromedio 9.31 .
+
+sri:ObservacionClimatica_PASTAZA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.55 ;
+    sri:precipitacionPromedio 10.06 .
+
+sri:ObservacionClimatica_PASTAZA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.94 ;
+    sri:precipitacionPromedio 10.64 .
+
+sri:ObservacionClimatica_PASTAZA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 19.91 ;
+    sri:precipitacionPromedio 12.52 .
+
+sri:ObservacionClimatica_PASTAZA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.76 ;
+    sri:precipitacionPromedio 6.29 .
+
+sri:ObservacionClimatica_PASTAZA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.32 ;
+    sri:precipitacionPromedio 7.16 .
+
+sri:ObservacionClimatica_PASTAZA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.70 ;
+    sri:precipitacionPromedio 9.74 .
+
+sri:ObservacionClimatica_PASTAZA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.72 ;
+    sri:precipitacionPromedio 9.41 .
+
+sri:ObservacionClimatica_PASTAZA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.94 ;
+    sri:precipitacionPromedio 6.20 .
+
+sri:Provincia_PICHINCHA
+    sri:nombreCapital "Quito" ;
+    sri:latitudCapital -0.18 ;
+    sri:longitudCapital -78.47 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_PICHINCHA_2025_12 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.16 ;
+    sri:precipitacionPromedio 10.57 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.78 ;
+    sri:precipitacionPromedio 18.60 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.98 ;
+    sri:precipitacionPromedio 25.54 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.54 ;
+    sri:precipitacionPromedio 14.48 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.53 ;
+    sri:precipitacionPromedio 9.45 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.67 ;
+    sri:precipitacionPromedio 6.75 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 11.92 ;
+    sri:precipitacionPromedio 1.74 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.65 ;
+    sri:precipitacionPromedio 4.11 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.76 ;
+    sri:precipitacionPromedio 2.42 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.95 ;
+    sri:precipitacionPromedio 11.35 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.49 ;
+    sri:precipitacionPromedio 19.20 .
+
+sri:ObservacionClimatica_PICHINCHA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.84 ;
+    sri:precipitacionPromedio 13.82 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.03 ;
+    sri:precipitacionPromedio 10.79 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.82 ;
+    sri:precipitacionPromedio 20.94 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.69 ;
+    sri:precipitacionPromedio 22.84 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.16 ;
+    sri:precipitacionPromedio 12.97 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.00 ;
+    sri:precipitacionPromedio 9.67 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.98 ;
+    sri:precipitacionPromedio 3.38 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.09 ;
+    sri:precipitacionPromedio 0.12 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.60 ;
+    sri:precipitacionPromedio 3.68 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.32 ;
+    sri:precipitacionPromedio 2.08 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.29 ;
+    sri:precipitacionPromedio 7.87 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.96 ;
+    sri:precipitacionPromedio 9.83 .
+
+sri:ObservacionClimatica_PICHINCHA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.36 ;
+    sri:precipitacionPromedio 3.04 .
+
+sri:Provincia_SANTA_ELENA
+    sri:nombreCapital "Santa Elena" ;
+    sri:latitudCapital -2.23 ;
+    sri:longitudCapital -80.86 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_SANTA_ELENA_2025_12 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.31 ;
+    sri:precipitacionPromedio 3.42 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.23 ;
+    sri:precipitacionPromedio 0.31 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.47 ;
+    sri:precipitacionPromedio 6.78 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.05 ;
+    sri:precipitacionPromedio 0.58 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.89 ;
+    sri:precipitacionPromedio 0.37 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.46 ;
+    sri:precipitacionPromedio 0.32 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.81 ;
+    sri:precipitacionPromedio 0.18 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.46 ;
+    sri:precipitacionPromedio 0.07 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.63 ;
+    sri:precipitacionPromedio 0.21 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.46 ;
+    sri:precipitacionPromedio 0.11 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.15 ;
+    sri:precipitacionPromedio 0.13 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.46 ;
+    sri:precipitacionPromedio 0.36 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.79 ;
+    sri:precipitacionPromedio 0.53 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.83 ;
+    sri:precipitacionPromedio 12.10 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.73 ;
+    sri:precipitacionPromedio 5.80 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.25 ;
+    sri:precipitacionPromedio 1.76 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.30 ;
+    sri:precipitacionPromedio 0.17 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.88 ;
+    sri:precipitacionPromedio 0.16 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.12 ;
+    sri:precipitacionPromedio 0.19 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.53 ;
+    sri:precipitacionPromedio 0.09 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.81 ;
+    sri:precipitacionPromedio 0.05 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.80 ;
+    sri:precipitacionPromedio 0.44 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.32 ;
+    sri:precipitacionPromedio 1.07 .
+
+sri:ObservacionClimatica_SANTA_ELENA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.71 ;
+    sri:precipitacionPromedio 0.13 .
+
+sri:Provincia_SANTO_DOMINGO_DE_LOS_TSACHILAS
+    sri:nombreCapital "Santo Domingo" ;
+    sri:latitudCapital -0.25 ;
+    sri:longitudCapital -79.17 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_12 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.49 ;
+    sri:precipitacionPromedio 21.99 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.96 ;
+    sri:precipitacionPromedio 14.36 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.09 ;
+    sri:precipitacionPromedio 15.93 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.16 ;
+    sri:precipitacionPromedio 21.99 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.52 ;
+    sri:precipitacionPromedio 7.18 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.06 ;
+    sri:precipitacionPromedio 4.47 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.67 ;
+    sri:precipitacionPromedio 0.93 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.78 ;
+    sri:precipitacionPromedio 1.65 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.55 ;
+    sri:precipitacionPromedio 2.29 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.08 ;
+    sri:precipitacionPromedio 3.42 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.58 ;
+    sri:precipitacionPromedio 2.84 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.83 ;
+    sri:precipitacionPromedio 7.29 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.05 ;
+    sri:precipitacionPromedio 11.19 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.24 ;
+    sri:precipitacionPromedio 25.59 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.58 ;
+    sri:precipitacionPromedio 22.18 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.06 ;
+    sri:precipitacionPromedio 18.57 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.65 ;
+    sri:precipitacionPromedio 10.10 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.95 ;
+    sri:precipitacionPromedio 4.58 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.58 ;
+    sri:precipitacionPromedio 1.65 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.53 ;
+    sri:precipitacionPromedio 1.21 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.65 ;
+    sri:precipitacionPromedio 1.75 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.60 ;
+    sri:precipitacionPromedio 4.76 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.77 ;
+    sri:precipitacionPromedio 6.32 .
+
+sri:ObservacionClimatica_SANTO_DOMINGO_DE_LOS_TSACHILAS_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.66 ;
+    sri:precipitacionPromedio 2.32 .
+
+sri:Provincia_SUCUMBIOS
+    sri:nombreCapital "Nueva Loja" ;
+    sri:latitudCapital 0.09 ;
+    sri:longitudCapital -76.89 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_SUCUMBIOS_2025_12 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.61 ;
+    sri:precipitacionPromedio 7.47 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.36 ;
+    sri:precipitacionPromedio 8.95 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.34 ;
+    sri:precipitacionPromedio 8.68 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.89 ;
+    sri:precipitacionPromedio 11.60 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.39 ;
+    sri:precipitacionPromedio 11.39 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.10 ;
+    sri:precipitacionPromedio 8.48 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.16 ;
+    sri:precipitacionPromedio 6.00 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.87 ;
+    sri:precipitacionPromedio 3.39 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.04 ;
+    sri:precipitacionPromedio 4.05 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.54 ;
+    sri:precipitacionPromedio 6.66 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.22 ;
+    sri:precipitacionPromedio 11.23 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.69 ;
+    sri:precipitacionPromedio 7.36 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.93 ;
+    sri:precipitacionPromedio 6.04 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.54 ;
+    sri:precipitacionPromedio 9.10 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.64 ;
+    sri:precipitacionPromedio 10.56 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.43 ;
+    sri:precipitacionPromedio 10.85 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.60 ;
+    sri:precipitacionPromedio 10.45 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.12 ;
+    sri:precipitacionPromedio 15.61 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.41 ;
+    sri:precipitacionPromedio 7.87 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.43 ;
+    sri:precipitacionPromedio 8.74 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 24.94 ;
+    sri:precipitacionPromedio 6.41 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.22 ;
+    sri:precipitacionPromedio 15.71 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 25.34 ;
+    sri:precipitacionPromedio 15.89 .
+
+sri:ObservacionClimatica_SUCUMBIOS_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 26.21 ;
+    sri:precipitacionPromedio 7.45 .
+
+sri:Provincia_TUNGURAHUA
+    sri:nombreCapital "Ambato" ;
+    sri:latitudCapital -1.24 ;
+    sri:longitudCapital -78.62 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_TUNGURAHUA_2025_12 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.03 ;
+    sri:precipitacionPromedio 5.04 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.93 ;
+    sri:precipitacionPromedio 4.96 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.85 ;
+    sri:precipitacionPromedio 3.65 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.34 ;
+    sri:precipitacionPromedio 3.82 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.10 ;
+    sri:precipitacionPromedio 4.37 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.43 ;
+    sri:precipitacionPromedio 5.80 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.83 ;
+    sri:precipitacionPromedio 3.58 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.38 ;
+    sri:precipitacionPromedio 2.50 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.74 ;
+    sri:precipitacionPromedio 2.04 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.60 ;
+    sri:precipitacionPromedio 6.60 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.58 ;
+    sri:precipitacionPromedio 10.90 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.70 ;
+    sri:precipitacionPromedio 11.48 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.82 ;
+    sri:precipitacionPromedio 9.33 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.10 ;
+    sri:precipitacionPromedio 11.77 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.71 ;
+    sri:precipitacionPromedio 8.17 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.99 ;
+    sri:precipitacionPromedio 6.38 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.17 ;
+    sri:precipitacionPromedio 4.63 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.19 ;
+    sri:precipitacionPromedio 5.44 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 12.92 ;
+    sri:precipitacionPromedio 5.34 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 13.41 ;
+    sri:precipitacionPromedio 3.34 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.07 ;
+    sri:precipitacionPromedio 2.32 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.16 ;
+    sri:precipitacionPromedio 4.31 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 14.61 ;
+    sri:precipitacionPromedio 10.48 .
+
+sri:ObservacionClimatica_TUNGURAHUA_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 15.03 ;
+    sri:precipitacionPromedio 2.74 .
+
+sri:Provincia_ZAMORA_CHINCHIPE
+    sri:nombreCapital "Zamora" ;
+    sri:latitudCapital -4.07 ;
+    sri:longitudCapital -78.95 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_01 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_02 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_03 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_04 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_05 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_06 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_07 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_08 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_09 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_10 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_11 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_12 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_01 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_02 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_03 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_04 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_05 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_06 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_07 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_08 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_09 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_10 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_11 ;
+    sri:observaClima sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_12 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.97 ;
+    sri:precipitacionPromedio 16.19 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 23.04 ;
+    sri:precipitacionPromedio 10.84 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.14 ;
+    sri:precipitacionPromedio 15.34 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.86 ;
+    sri:precipitacionPromedio 17.71 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.44 ;
+    sri:precipitacionPromedio 17.40 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.15 ;
+    sri:precipitacionPromedio 19.13 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.11 ;
+    sri:precipitacionPromedio 20.70 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.81 ;
+    sri:precipitacionPromedio 11.41 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.99 ;
+    sri:precipitacionPromedio 13.48 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.43 ;
+    sri:precipitacionPromedio 9.55 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.92 ;
+    sri:precipitacionPromedio 3.35 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2021_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2021"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.83 ;
+    sri:precipitacionPromedio 3.95 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_01 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--01"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.67 ;
+    sri:precipitacionPromedio 7.12 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_02 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--02"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.76 ;
+    sri:precipitacionPromedio 8.64 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_03 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--03"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.46 ;
+    sri:precipitacionPromedio 9.35 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_04 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--04"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.46 ;
+    sri:precipitacionPromedio 8.95 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_05 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--05"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.36 ;
+    sri:precipitacionPromedio 13.87 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_06 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--06"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.23 ;
+    sri:precipitacionPromedio 12.50 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_07 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--07"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.36 ;
+    sri:precipitacionPromedio 14.91 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_08 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--08"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.48 ;
+    sri:precipitacionPromedio 11.68 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_09 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--09"^^xsd:gMonth ;
+    sri:temperaturaPromedio 20.44 ;
+    sri:precipitacionPromedio 11.28 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_10 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--10"^^xsd:gMonth ;
+    sri:temperaturaPromedio 21.52 ;
+    sri:precipitacionPromedio 6.98 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_11 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--11"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.43 ;
+    sri:precipitacionPromedio 6.09 .
+
+sri:ObservacionClimatica_ZAMORA_CHINCHIPE_2025_12 a sri:ObservacionClimatica ;
+    sri:anioClima "2025"^^xsd:gYear ;
+    sri:mesClima "--12"^^xsd:gMonth ;
+    sri:temperaturaPromedio 22.92 ;
+    sri:precipitacionPromedio 2.95 .
+
