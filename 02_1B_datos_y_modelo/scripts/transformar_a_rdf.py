@@ -2,22 +2,22 @@
 """
 Transformación de datos a RDF/Turtle: SRI 2021 y 2025, Banco Mundial (renta petrolera e inflación) y Open-Meteo.
 
-Entradas (carpeta datos/):
+Entradas (carpeta datos/originales/):
   sri_ventas_2021.csv                  SRI 2021, latin1, separador '|', coma decimal, columna VENTAS_NETAS_TARIFA_12
   sri_ventas_2025.csv                  SRI 2025, UTF-8, separador ',', decimales con coma entre comillas, VENTAS_NETAS_TARIFA_GRAVADA
   banco_mundial_renta_petrolera.json   API World Bank, NY.GDP.PETR.RT.ZS
   banco_mundial_inflacion.json         API World Bank, FP.CPI.TOTL.ZG
   open_meteo_2021_2025_mensual.csv     (opcional) clima mensual de las 24 capitales provinciales
-Salidas (carpeta rdf/):
+Salidas (carpeta 03_1C_construccion_del_grafo/rdf/):
   instancias_territorio.ttl   provincias, cantones y sectores (compartidos por los dos años)
   instancias_sri_2021.ttl     registros de venta 2021 y su enlace desde el cantón
   instancias_sri_2025.ttl     registros de venta 2025 y su enlace desde el cantón
   instancias_banco_mundial.ttl  renta petrolera (sri:RentaPetrolera) e inflación (sri:Inflacion)
   instancias_clima.ttl        observaciones climáticas mensuales y datos de la capital
-  reporte_transformacion.md   conteos y problemas de calidad
-y datos/calidad_sri_anomalias.csv.
+Archivo de calidad: datos/originales/calidad_sri_anomalias.csv
+Reporte: 03_1C_construccion_del_grafo/informes/reporte_transformacion.md
 
-Uso:  python scripts/transformar_a_rdf.py
+Uso desde la raíz del repositorio:  python 02_1B_datos_y_modelo/scripts/transformar_a_rdf.py
 """
 import json
 import re
@@ -28,7 +28,9 @@ from pathlib import Path
 import pandas as pd
 
 BASE = Path(__file__).resolve().parent.parent
-D, R = BASE / "datos", BASE / "rdf"
+D = BASE / "datos" / "originales"
+R = BASE.parent / "03_1C_construccion_del_grafo" / "rdf"
+INFORMES = BASE.parent / "03_1C_construccion_del_grafo" / "informes"
 
 CIIU = {
     "A": "Agricultura, ganadería, silvicultura y pesca",
@@ -60,7 +62,7 @@ HEAD = """@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix sri:  <http://example.org/ec/sri-territorial/> .
 
 # {titulo}
-# Generado por scripts/transformar_a_rdf.py con las clases y propiedades de rdf/esquema_rdf.ttl.
+# Generado por scripts/transformar_a_rdf.py con las clases y propiedades de rdf/esquema_semantico.ttl.
 
 """
 
@@ -112,6 +114,8 @@ def leer_sri(ruta, anio):
 
 
 def main():
+    R.mkdir(parents=True, exist_ok=True)
+    INFORMES.mkdir(parents=True, exist_ok=True)
     rep = []
     anomalias = []
     limpios = {}
@@ -252,7 +256,7 @@ def main():
     L += ["", "## Tripletas por archivo\n", "| Archivo | Tripletas |", "|---|---:|"]
     L += [f"| {k} | {v:,} |" for k, v in total.items()]
     L += [f"| **Total instancias** | **{sum(total.values()):,}** |"]
-    (R / "reporte_transformacion.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (INFORMES / "reporte_transformacion.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 
 

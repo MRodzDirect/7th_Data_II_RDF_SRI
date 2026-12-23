@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Verifica todos los rdf/instancias_*.ttl contra rdf/esquema_rdf.ttl: sintaxis, conteos, dominio, rango y tipos de dato."""
+"""Verifica los RDF de instancias de 1C contra el esquema semántico de 1B."""
 from pathlib import Path
 import rdflib
 from rdflib import RDF, RDFS, XSD, Literal, URIRef
 
-B = Path(__file__).resolve().parent.parent
-esq = rdflib.Graph().parse(B / "rdf" / "esquema_rdf.ttl", format="turtle")
+BASE = Path(__file__).resolve().parent.parent
+RDF_DIR = BASE.parent / "03_1C_construccion_del_grafo" / "rdf"
+esq = rdflib.Graph().parse(BASE / "rdf" / "esquema_semantico.ttl", format="turtle")
 ins = rdflib.Graph()
-for f in sorted((B / "rdf").glob("instancias_*.ttl")):
+for f in sorted(RDF_DIR.glob("instancias_*.ttl")):
     n = len(ins); ins.parse(f, format="turtle"); print(f"{f.name}: +{len(ins) - n:,} tripletas nuevas")
 print("Tripletas del esquema   :", len(esq))
 print("Tripletas de instancias :", len(ins))
