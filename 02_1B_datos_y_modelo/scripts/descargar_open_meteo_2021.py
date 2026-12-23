@@ -7,6 +7,8 @@ Las coordenadas son aproximadas; Open-Meteo las ajusta a su cuadrícula (~10 km)
 Los nombres de provincia coinciden con los del CSV del SRI (mayúsculas, sin tilde salvo CAÑAR).
 """
 import time
+from pathlib import Path
+
 import pandas as pd
 import requests
 
@@ -65,5 +67,7 @@ for prov, capital, lat, lon in CAPITALES:
     time.sleep(1)
 
 out = pd.concat(filas, ignore_index=True).round(2)
-out.to_csv("open_meteo_2021_mensual.csv", index=False, encoding="utf-8")
-print(len(out), "filas guardadas en open_meteo_2021_mensual.csv")
+salida = Path(__file__).resolve().parents[1] / "datos" / "originales" / "open_meteo_2021_mensual.csv"
+salida.parent.mkdir(parents=True, exist_ok=True)
+out.to_csv(salida, index=False, encoding="utf-8")
+print(len(out), "filas guardadas en", salida)
